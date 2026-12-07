@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre | João Miranda de Camargo</title>
+  <meta name="description" content="Biografia e informações profissionais sobre João Miranda de Camargo, escritor e roteirista brasileiro.">
+  <meta name="author" content="João Miranda de Camargo">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://ogramac.com.br/pt/sobre/">
+  <link rel="alternate" hreflang="en" href="https://ogramac.com.br/about/">
+  <link rel="alternate" hreflang="pt-BR" href="https://ogramac.com.br/pt/sobre/">
+  <link rel="alternate" hreflang="x-default" href="https://ogramac.com.br/about/">
+  <style>
+
+:root {
+      color-scheme: light;
+      --bg: #ffffff;
+      --paper: #191919;
+      --muted: #777777;
+      --soft: #f5f5f3;
+      --line: #e9e9e7;
+      --accent: #8b755b;
+      --serif: "Iowan Old Style", "Baskerville", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      --page: 1440px;
+      --pad: clamp(26px, 8vw, 124px);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--paper); font: 15px/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+    h1, h2, h3, p, figure { margin: 0; }
+    img { display: block; max-width: 100%; }
+    .shell { width: 100%; max-width: var(--page); margin-inline: auto; padding-inline: var(--pad); }
+    .eyebrow { font-size: 10px; font-weight: 600; letter-spacing: .18em; line-height: 1.5; text-transform: uppercase; }
+    .muted { color: var(--muted); }
+    .skip { position: absolute; z-index: 20; left: 16px; top: -100px; padding: 10px 16px; background: var(--paper); color: white; }
+    .skip:focus { top: 16px; }
+
+    /* Navigation */
+    .header { position: relative; z-index: 5; background: rgba(255,255,255,.92); border-bottom: 1px solid rgba(0,0,0,.045); }
+    .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+    .wordmark { font-family: var(--serif); font-size: 20px; letter-spacing: -.035em; white-space: nowrap; }
+    .nav { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 2.6vw, 38px); }
+    .nav a, .languages { font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    .nav a { color: #777; transition: color .2s ease; }
+    .nav a:hover, .nav a[aria-current] { color: var(--paper); }
+    .languages { display: flex; align-items: center; gap: 8px; color: #999; white-space: nowrap; }
+    .languages a { display: inline-block; padding: 4px 0; color: #999; font-size: inherit; letter-spacing: inherit; transition: color .2s ease; }
+    .languages a[aria-current="page"], .languages a:hover { color: var(--paper); }
+
+    /* Intro */
+    .hero { padding-block: clamp(110px, 15vw, 205px) clamp(120px, 16vw, 220px); }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr); align-items: center; gap: clamp(48px, 9vw, 140px); }
+    .hero-copy { max-width: 850px; }
+    .hero-kicker { margin-bottom: 34px; color: var(--muted); }
+    h1 { max-width: 900px; font-family: var(--serif); font-size: clamp(52px, 8.3vw, 116px); font-weight: 400; line-height: .98; letter-spacing: -.065em; }
+    
+    
+    .hero-portrait { width: 100%; max-width: 360px; justify-self: end; }
+    .portrait-image { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: var(--soft); }
+    .portrait-image img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .hero-portrait figcaption { max-width: 330px; margin-top: 15px; color: var(--muted); font-size: 12px; line-height: 1.65; }
+
+    /* Featured work */
+    .featured { padding-block: clamp(84px, 11vw, 150px) clamp(100px, 13vw, 176px); border-top: 1px solid var(--line); }
+    .feature-intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(240px, .9fr); align-items: end; gap: clamp(40px, 8vw, 120px); margin-bottom: clamp(42px, 6vw, 82px); }
+    
+    h2 { font-family: var(--serif); font-size: clamp(43px, 6.1vw, 82px); font-weight: 400; line-height: 1.02; letter-spacing: -.055em; }
+    .feature-kicker { margin-bottom: 22px; color: var(--accent); }
+    .feature-copy { max-width: 520px; padding-bottom: 7px; }
+    .feature-copy p { color: #555; font-size: 16px; line-height: 1.85; }
+    .feature-credit { margin-top: 18px; color: #888; font-size: 11px; line-height: 1.7; letter-spacing: .035em; }
+    
+    .text-link { display: inline-flex; align-items: center; gap: 12px; margin-top: 24px; padding-bottom: 5px; border-bottom: 1px solid #b9a58d; font-size: 10px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; transition: gap .2s ease; }
+    .text-link:hover { gap: 18px; }
+    .feature-hero-image { position: relative; width: 100%; aspect-ratio: 2.05 / 1; overflow: hidden; background: #f4f4f2; }
+    .feature-hero-image img, .gallery-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+    .feature-hero-image:hover img, .gallery-image:hover img { transform: scale(1.025); }
+    .image-frame.is-empty { display: grid; place-items: center; }
+    .image-frame.is-empty::after { content: ""; }
+    .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
+    .gallery-item { min-width: 0; }
+    .gallery-image { width: 100%; aspect-ratio: 1.2 / 1; overflow: hidden; background: #f4f4f2; }
+    
+
+    /* Biography */
+    .about { padding-block: clamp(92px, 12vw, 160px); border-top: 1px solid var(--line); }
+    .about-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(44px, 10vw, 150px); }
+    
+    .about-heading h2 { max-width: 480px; font-size: clamp(38px, 4.7vw, 62px); }
+    .about-copy { max-width: 650px; }
+    .about-copy .lead { font: 400 clamp(22px, 2.5vw, 31px)/1.5 var(--serif); letter-spacing: -.02em; }
+    .about-copy .detail { max-width: 590px; margin-top: 20px; color: #777; font-size: 14px; line-height: 1.9; }
+    
+
+    /* Footer */
+    .footer { border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; justify-content: flex-start; align-items: end; gap: 30px; padding-block: 30px 22px; }
+    .footer-title { font: 400 19px/1.1 var(--serif); letter-spacing: -.035em; }
+    
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-block: 14px 18px; border-top: 1px solid var(--line); color: #999; font-size: 10px; }
+    .footer-press { color: #aaa; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; transition: color .2s ease; }
+    .footer-press:hover { color: var(--paper); }
+
+    @media (max-width: 850px) {
+      .header-inner { flex-wrap: wrap; gap: 14px 24px; padding-block: 18px; }
+      .nav { order: 3; width: 100%; justify-content: flex-start; flex-wrap: wrap; gap: 12px 24px; padding-top: 13px; border-top: 1px solid var(--line); }
+      .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(180px, .62fr); gap: 38px; }
+      .feature-intro { grid-template-columns: 1fr; gap: 25px; }
+      .feature-copy { max-width: 600px; }
+      .about-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
+    @media (max-width: 580px) {
+      :root { --pad: 24px; }
+      .wordmark { font-size: 18px; }
+      .hero { padding-block: 76px 92px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 42px; }
+      .hero-copy { order: 1; }
+      .hero-portrait { order: 2; justify-self: start; max-width: 290px; }
+      .hero-kicker { margin-bottom: 24px; }
+      h1 { font-size: clamp(48px, 13vw, 72px); }
+      .featured { padding-block: 78px 94px; }
+      h2 { font-size: clamp(43px, 11vw, 60px); }
+      .feature-hero-image { aspect-ratio: 1.25 / 1; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+      .gallery-image { aspect-ratio: 1.35 / 1; }
+      .about { padding-block: 84px; }
+      .footer-inner { align-items: start; flex-direction: column; }
+      .footer-bottom { flex-direction: row; gap: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
+
+
+/* Public identity links */
+.social-links { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+.social-links a { color: #999; font-size: 9px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; transition: color .2s ease; }
+.social-links a:hover { color: var(--paper); }
+@media (max-width: 580px) { .social-links { gap: 14px; } }
+
+/* About pages */
+.bio-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr); align-items: center; gap: clamp(48px, 9vw, 140px); padding-block: clamp(100px, 14vw, 190px) clamp(110px, 14vw, 190px); }
+.bio-hero-copy { max-width: 850px; }
+.bio-kicker { margin-bottom: 30px; }
+.bio-hero h1 { margin-bottom: 34px; }
+.bio-lead { max-width: 690px; font: 400 clamp(23px, 2.8vw, 36px)/1.48 var(--serif); letter-spacing: -.025em; }
+.bio-portrait { width: 100%; max-width: 340px; justify-self: end; }
+.bio-portrait-image { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: var(--soft); }
+.bio-portrait-image img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.bio-portrait figcaption { margin-top: 13px; color: var(--muted); font-size: 11px; }
+.bio-body { border-top: 1px solid var(--line); padding-block: clamp(48px, 7vw, 90px) clamp(90px, 12vw, 150px); }
+.bio-section { display: grid; grid-template-columns: minmax(150px, .45fr) minmax(0, 1.55fr); gap: clamp(36px, 7vw, 100px); padding-block: clamp(38px, 5vw, 66px); border-bottom: 1px solid var(--line); }
+.bio-label { color: var(--muted); padding-top: 11px; }
+.bio-section-copy { max-width: 790px; }
+.bio-section-copy h2 { margin-bottom: 24px; font-size: clamp(32px, 4vw, 49px); }
+.bio-section-copy p { max-width: 720px; color: #555; font-size: 15px; line-height: 1.9; }
+.bio-section-copy p + p { margin-top: 17px; }
+.bio-section-copy em { font-family: var(--serif); }
+.bio-section-last { border-bottom: 0; }
+.bio-profile-links { display: flex; flex-wrap: wrap; gap: 14px 32px; margin-top: 10px; }
+.bio-profile-links a { display: inline-flex; align-items: center; gap: 9px; padding-bottom: 5px; border-bottom: 1px solid #c9c9c5; font-size: 11px; font-weight: 600; letter-spacing: .11em; text-transform: uppercase; transition: border-color .2s ease, color .2s ease; }
+.bio-profile-links a:hover { border-color: var(--paper); color: var(--accent); }
+@media (max-width: 850px) {
+  .bio-hero { grid-template-columns: minmax(0, 1fr) minmax(180px, .62fr); gap: 38px; }
+  .bio-section { grid-template-columns: minmax(120px, .5fr) minmax(0, 1.5fr); gap: 36px; }
+}
+@media (max-width: 580px) {
+  .bio-hero { grid-template-columns: 1fr; gap: 42px; padding-block: 76px 92px; }
+  .bio-hero h1 { margin-bottom: 25px; font-size: clamp(48px, 13vw, 72px); }
+  .bio-portrait { justify-self: start; max-width: 290px; }
+  .bio-body { padding-block: 30px 80px; }
+  .bio-section { grid-template-columns: 1fr; gap: 18px; padding-block: 34px; }
+  .bio-label { padding-top: 0; }
+  .bio-section-copy h2 { margin-bottom: 18px; }
+  .bio-profile-links { gap: 14px 22px; }
+}
+
+
+/* Contact page */
+.contact-hero {
+  padding-block: clamp(110px, 15vw, 205px) clamp(82px, 10vw, 138px);
+}
+.contact-hero-copy { max-width: 930px; }
+.contact-kicker { margin-bottom: 34px; }
+.contact-hero h1 { margin-bottom: 34px; }
+.contact-lead {
+  max-width: 720px;
+  font: 400 clamp(23px, 2.8vw, 36px)/1.48 var(--serif);
+  letter-spacing: -.025em;
+}
+.contact-body {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(48px, 7vw, 92px) clamp(90px, 12vw, 154px);
+}
+.contact-group {
+  display: grid;
+  grid-template-columns: minmax(150px, .45fr) minmax(0, 1.55fr);
+  gap: clamp(36px, 7vw, 100px);
+  padding-block: clamp(38px, 5vw, 66px);
+  border-bottom: 1px solid var(--line);
+}
+.contact-group:last-child { border-bottom: 0; }
+.contact-group-label { color: var(--muted); padding-top: 10px; }
+.contact-group-copy { max-width: 900px; }
+.contact-group-copy h2 {
+  margin-bottom: 25px;
+  font-size: clamp(32px, 4vw, 49px);
+}
+.contact-list { border-top: 1px solid var(--line); }
+.contact-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding-block: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.contact-entry:last-child { border-bottom: 0; }
+.contact-entry h3 {
+  margin-bottom: 5px;
+  font: 400 clamp(21px, 2.2vw, 27px)/1.25 var(--serif);
+  letter-spacing: -.025em;
+}
+.contact-entry p { color: var(--muted); font-size: 13px; line-height: 1.7; }
+.contact-email {
+  display: inline-block;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #c9c9c5;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: nowrap;
+  transition: color .2s ease, border-color .2s ease;
+}
+.contact-email:hover { color: var(--accent); border-color: var(--accent); }
+@media (max-width: 850px) {
+  .contact-group { grid-template-columns: minmax(120px, .5fr) minmax(0, 1.5fr); gap: 36px; }
+}
+@media (max-width: 580px) {
+  .contact-hero { padding-block: 76px 82px; }
+  .contact-hero h1 { margin-bottom: 25px; font-size: clamp(48px, 13vw, 72px); }
+  .contact-body { padding-block: 30px 80px; }
+  .contact-group { grid-template-columns: 1fr; gap: 18px; padding-block: 34px; }
+  .contact-group-label { padding-top: 0; }
+  .contact-group-copy h2 { margin-bottom: 18px; }
+  .contact-entry { grid-template-columns: 1fr; gap: 12px; padding-block: 21px; }
+  .contact-email { justify-self: start; }
+}
+
+/* About page */
+.bio-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr);
+  align-items: center;
+  gap: clamp(48px, 9vw, 140px);
+  padding-block: clamp(100px, 14vw, 190px) clamp(110px, 14vw, 190px);
+}
+.bio-hero-copy { max-width: 850px; }
+.bio-kicker { margin-bottom: 30px; }
+.bio-hero h1 { margin-bottom: 34px; }
+.bio-lead {
+  max-width: 690px;
+  font: 400 clamp(23px, 2.8vw, 36px)/1.48 var(--serif);
+  letter-spacing: -.025em;
+}
+.bio-portrait { width: 100%; max-width: 340px; justify-self: end; }
+.bio-portrait-image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--soft);
+}
+.bio-portrait-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.bio-portrait figcaption {
+  margin-top: 13px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.65;
+}
+.bio-body {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(48px, 7vw, 90px) clamp(90px, 12vw, 150px);
+}
+.bio-section {
+  display: grid;
+  grid-template-columns: minmax(150px, .45fr) minmax(0, 1.55fr);
+  gap: clamp(36px, 7vw, 100px);
+  padding-block: clamp(38px, 5vw, 66px);
+  border-bottom: 1px solid var(--line);
+}
+.bio-label { color: var(--muted); padding-top: 11px; }
+.bio-section-copy { max-width: 790px; }
+.bio-section-copy h2 {
+  margin-bottom: 24px;
+  font-size: clamp(32px, 4vw, 49px);
+}
+.bio-section-copy p {
+  max-width: 720px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.9;
+}
+.bio-section-copy p + p { margin-top: 17px; }
+.bio-section-copy em { font-family: var(--serif); }
+.bio-section-last { border-bottom: 0; }
+.bio-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 32px;
+  margin-top: 10px;
+}
+.bio-profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #c9c9c5;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  transition: border-color .2s ease, color .2s ease;
+}
+.bio-profile-links a:hover { border-color: var(--paper); color: var(--accent); }
+
+@media (max-width: 850px) {
+  .bio-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(180px, .62fr);
+    gap: 38px;
+  }
+  .bio-section {
+    grid-template-columns: minmax(120px, .5fr) minmax(0, 1.5fr);
+    gap: 36px;
+  }
+}
+@media (max-width: 580px) {
+  .bio-hero {
+    grid-template-columns: 1fr;
+    gap: 42px;
+    padding-block: 76px 92px;
+  }
+  .bio-hero h1 {
+    margin-bottom: 25px;
+    font-size: clamp(48px, 13vw, 72px);
+  }
+  .bio-portrait { justify-self: start; max-width: 290px; }
+  .bio-body { padding-block: 30px 80px; }
+  .bio-section {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-block: 34px;
+  }
+  .bio-label { padding-top: 0; }
+  .bio-section-copy h2 { margin-bottom: 18px; }
+  .bio-profile-links { gap: 14px 22px; }
+}
+
+  
+
+/* Dedicated section pages */
+.interior-hero { padding-block: clamp(110px, 15vw, 205px) clamp(82px, 10vw, 138px); }
+.interior-hero-copy { max-width: 980px; }
+.interior-kicker { margin-bottom: 34px; }
+.interior-hero h1 { margin-bottom: 34px; }
+.interior-lead { max-width: 780px; font: 400 clamp(23px, 2.8vw, 36px)/1.48 var(--serif); letter-spacing: -.025em; }
+.interior-body { border-top: 1px solid var(--line); padding-block: clamp(48px, 7vw, 92px) clamp(90px, 12vw, 154px); }
+.interior-section { display: grid; grid-template-columns: minmax(150px, .45fr) minmax(0, 1.55fr); gap: clamp(36px, 7vw, 100px); padding-block: clamp(38px, 5vw, 66px); border-bottom: 1px solid var(--line); }
+.interior-section:last-child { border-bottom: 0; }
+.interior-label { color: var(--muted); padding-top: 10px; }
+.interior-copy { max-width: 850px; }
+.interior-copy h2 { margin-bottom: 22px; font-size: clamp(32px, 4vw, 49px); }
+.interior-copy p { max-width: 720px; color: #555; font-size: 15px; line-height: 1.9; }
+.interior-copy p + p { margin-top: 17px; }
+.interior-feature { display: grid; grid-template-columns: minmax(240px, .9fr) minmax(0, 1.1fr); gap: clamp(34px, 7vw, 90px); align-items: center; padding-block: clamp(40px, 6vw, 76px); border-bottom: 1px solid var(--line); }
+.interior-feature-image { width: 100%; aspect-ratio: 1.55 / 1; overflow: hidden; background: var(--soft); }
+.interior-feature-image img { width: 100%; height: 100%; object-fit: cover; }
+.interior-feature-copy { max-width: 650px; }
+.interior-feature-copy h2 { margin: 14px 0 18px; font-size: clamp(38px, 5vw, 62px); }
+.interior-feature-copy p { color: #555; font-size: 15px; line-height: 1.9; }
+.interior-feature-copy .feature-credit { margin-top: 18px; color: #888; font-size: 11px; }
+.press-address { display: inline-block; margin-top: 22px; padding-bottom: 5px; border-bottom: 1px solid #c9c9c5; font-size: 13px; }
+.press-address:hover { color: var(--accent); border-color: var(--accent); }
+@media (max-width: 850px) {
+  .interior-section { grid-template-columns: minmax(120px, .5fr) minmax(0, 1.5fr); gap: 36px; }
+  .interior-feature { grid-template-columns: 1fr 1fr; gap: 32px; }
+}
+@media (max-width: 580px) {
+  .interior-hero { padding-block: 76px 82px; }
+  .interior-hero h1 { margin-bottom: 25px; font-size: clamp(48px, 13vw, 72px); }
+  .interior-body { padding-block: 30px 80px; }
+  .interior-section { grid-template-columns: 1fr; gap: 18px; padding-block: 34px; }
+  .interior-label { padding-top: 0; }
+  .interior-feature { grid-template-columns: 1fr; gap: 25px; padding-block: 34px; }
+  .interior-feature-copy h2 { margin-top: 10px; }
+}
+
+  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='23' fill='%2323211e'%3EJMC%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="João Miranda de Camargo">
+  <meta property="og:title" content="Sobre | João Miranda de Camargo">
+  <meta property="og:description" content="Biografia e informações profissionais sobre João Miranda de Camargo, escritor e roteirista brasileiro.">
+  <meta property="og:url" content="https://ogramac.com.br/pt/sobre/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
+  <meta property="og:image:secure_url" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Retrato de João Miranda de Camargo.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sobre | João Miranda de Camargo">
+  <meta name="twitter:description" content="Biografia e informações profissionais sobre João Miranda de Camargo, escritor e roteirista brasileiro.">
+  <meta name="twitter:image" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://ogramac.com.br/#person",
+      "name": "João Miranda de Camargo",
+      "alternateName": "J. M. Camargo",
+      "url": "https://ogramac.com.br/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ogramac.com.br/#website",
+      "url": "https://ogramac.com.br/",
+      "name": "João Miranda de Camargo",
+      "publisher": {
+        "@id": "https://ogramac.com.br/#person"
+      },
+      "inLanguage": [
+        "en",
+        "pt-BR"
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://ogramac.com.br/pt/sobre/#webpage",
+      "url": "https://ogramac.com.br/pt/sobre/",
+      "name": "Sobre | João Miranda de Camargo",
+      "description": "Biografia e informações profissionais sobre João Miranda de Camargo, escritor e roteirista brasileiro.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://ogramac.com.br/#website"
+      },
+      "about": {
+        "@id": "https://ogramac.com.br/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://ogramac.com.br/pt/sobre/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ogramac.com.br/pt/sobre/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://ogramac.com.br/pt/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sobre",
+          "item": "https://ogramac.com.br/pt/sobre/"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/pt/" aria-label="João Miranda de Camargo — Início">João Miranda de Camargo</a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="/pt/">Início</a>
+        <a href="/pt/filmes/">Filmes</a>
+        <a href="/pt/livros/">Livros</a>
+        <a href="/pt/sobre/" aria-current="page">Sobre</a>
+        <a href="/pt/imprensa/">Imprensa</a>
+        <a href="/pt/contato/">Contato</a>
+      </nav>
+      <nav class="languages" aria-label="Idioma">
+        <a href="/about/" lang="en" hreflang="en">EN</a><span aria-hidden="true">/</span><a href="/pt/sobre/" lang="pt-BR" hreflang="pt-BR" aria-current="page">PT</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="bio-hero shell" aria-labelledby="page-title">
+      <div class="bio-hero-copy">
+        <p class="bio-kicker eyebrow muted">Escritor · Roteirista</p>
+        <h1 id="page-title">Sobre</h1>
+        <p class="bio-lead">João Miranda de Camargo é escritor e roteirista brasileiro, com trabalhos que transitam entre literatura e cinema.</p>
+      </div>
+      <figure class="bio-portrait">
+        <div class="bio-portrait-image"><img src="/images/photos/exemplemyphoto.png" alt="Retrato de João Miranda de Camargo." fetchpriority="high" decoding="async"></div>
+      </figure>
+    </section>
+    <section class="bio-body">
+      <div class="shell">
+        <section class="bio-section">
+          <p class="bio-label eyebrow">01 / Literatura</p>
+          <div class="bio-section-copy">
+            <h2>Trabalho literário</h2>
+            <p>É coautor, ao lado de Rafael Guth Franco, da trilogia de ficção científica Uma Guerra do Amanhã.</p>
+          </div>
+        </section>
+        <section class="bio-section">
+          <p class="bio-label eyebrow">02 / Cinema</p>
+          <div class="bio-section-copy">
+            <h2>Cinema e roteiro</h2>
+            <p>Também desenvolve projetos originais para o cinema, entre o drama, o suspense e a ficção especulativa.</p>
+          </div>
+        </section>
+        <section class="bio-section bio-section-last">
+          <p class="bio-label eyebrow">03 / Perfis</p>
+          <div class="bio-section-copy">
+            <h2>Perfis públicos</h2>
+            <div class="bio-profile-links">
+              <a href="https://www.linkedin.com/in/jo%C3%A3o-miranda-de-camargo-b6b86a398/" target="_blank" rel="me noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://www.goodreads.com/author/show/71763936.Jo_o_Miranda_de_Camargo" target="_blank" rel="me noopener noreferrer">Goodreads ↗</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-inner">
+        <a class="footer-title" href="/pt/">João Miranda de Camargo</a>
+        <nav class="social-links" aria-label="Perfis públicos">
+          <a href="https://www.linkedin.com/in/jo%C3%A3o-miranda-de-camargo-b6b86a398/" rel="me noopener noreferrer" target="_blank">LinkedIn</a>
+          <a href="https://www.goodreads.com/author/show/71763936.Jo_o_Miranda_de_Camargo" rel="me noopener noreferrer" target="_blank">Goodreads</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 João Miranda de Camargo</span>
+        <a class="footer-press" href="/pt/imprensa/">Imprensa</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
