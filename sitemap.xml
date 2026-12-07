@@ -1,19 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ogramac.com.br/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ogramac.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ogramac.com.br/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ogramac.com.br/"/>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://ogramac.com.br/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ogramac.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ogramac.com.br/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ogramac.com.br/"/>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://ogramac.com.br/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ogramac.com.br/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ogramac.com.br/pt/contato/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ogramac.com.br/contact/"/>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://ogramac.com.br/pt/contato/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ogramac.com.br/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ogramac.com.br/pt/contato/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ogramac.com.br/contact/"/>
     <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
