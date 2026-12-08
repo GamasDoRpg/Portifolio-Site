@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Other Interests | João Miranda de Camargo</title>
+  <meta name="description" content="João Miranda de Camargo's interests and projects in data infrastructure, astronomy and game development.">
+  <meta name="author" content="João Miranda de Camargo">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://ogramac.com.br/other-interests/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="João Miranda de Camargo">
+  <meta property="og:title" content="Other Interests | João Miranda de Camargo">
+  <meta property="og:description" content="Data infrastructure, astronomy and game development.">
+  <meta property="og:url" content="https://ogramac.com.br/other-interests/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Other Interests | João Miranda de Camargo">
+  <meta name="twitter:description" content="Data infrastructure, astronomy and game development.">
+  <meta name="twitter:image" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://ogramac.com.br/#person",
+        "name": "João Miranda de Camargo",
+        "alternateName": "J. M. Camargo",
+        "url": "https://ogramac.com.br/",
+        "sameAs": [
+          "https://www.linkedin.com/in/jo%C3%A3o-miranda-de-camargo-b6b86a398/",
+          "https://www.goodreads.com/author/show/71763936.Jo_o_Miranda_de_Camargo"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://ogramac.com.br/other-interests/#webpage",
+        "url": "https://ogramac.com.br/other-interests/",
+        "name": "Other Interests | João Miranda de Camargo",
+        "inLanguage": "en",
+        "about": { "@id": "https://ogramac.com.br/#person" }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #191919;
+      --muted: #777;
+      --soft: #f3f1ed;
+      --line: #e8e6e2;
+      --accent: #8b755b;
+      --serif: "Iowan Old Style", "Baskerville", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      --page: 1440px;
+      --pad: clamp(26px, 8vw, 124px);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--paper);
+      font: 15px/1.7 var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    h1, h2, p, figure { margin: 0; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+    .shell {
+      width: 100%;
+      max-width: var(--page);
+      margin-inline: auto;
+      padding-inline: var(--pad);
+    }
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .14em;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    /* Navigation */
+    .header {
+      position: relative;
+      z-index: 5;
+      background: rgba(255,255,255,.95);
+      border-bottom: 1px solid rgba(0,0,0,.045);
+    }
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+    .wordmark {
+      font: 400 20px/1.1 var(--serif);
+      letter-spacing: -.035em;
+      white-space: nowrap;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: clamp(16px, 2.4vw, 34px);
+    }
+    .nav a {
+      color: #777;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      transition: color .2s ease;
+    }
+    .nav a:hover { color: var(--paper); }
+
+    /* Page introduction */
+    .hero {
+      padding-block: clamp(105px, 15vw, 190px) clamp(90px, 12vw, 145px);
+    }
+    h1 {
+      max-width: 1000px;
+      font: 400 clamp(58px, 9vw, 112px)/.98 var(--serif);
+      letter-spacing: -.065em;
+    }
+
+    /* Alternating full-width sections */
+    .interest { padding-block: clamp(58px, 7vw, 88px); }
+    .interest-light { background: #fff; }
+    .interest-soft { background: var(--soft); }
+    .interest-inner {
+      display: grid;
+      grid-template-columns: minmax(150px, .45fr) minmax(0, 1.55fr);
+      gap: clamp(36px, 7vw, 100px);
+    }
+    .section-label { color: var(--muted); padding-top: 10px; }
+    .section-copy { max-width: 850px; }
+    h2 {
+      margin-bottom: 24px;
+      font: 400 clamp(38px, 4.5vw, 56px)/1.08 var(--serif);
+      letter-spacing: -.045em;
+    }
+    .section-copy p {
+      max-width: 760px;
+      color: #555;
+      font-size: 15px;
+      line-height: 1.9;
+    }
+    .section-copy p + p { margin-top: 17px; }
+    .section-copy em { font-family: var(--serif); }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 25px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #b9a58d;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      transition: gap .2s ease;
+    }
+    .text-link:hover { gap: 18px; }
+
+    .project-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 25px;
+      color: #777;
+      font-size: 11px;
+    }
+    .project-facts span::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 4px;
+      margin: 0 9px 2px 0;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .project-status {
+      margin-top: 24px !important;
+      padding: 14px 17px;
+      border-left: 2px solid var(--accent);
+      background: rgba(139,117,91,.07);
+      color: #666 !important;
+      font-size: 12px !important;
+      line-height: 1.75 !important;
+    }
+    .project-status strong {
+      display: block;
+      margin-bottom: 3px;
+      color: #39352f;
+      font-size: 9px;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    /* Generic image galleries */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 36px;
+    }
+    .gallery-item { min-width: 0; }
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #e8e6e1;
+    }
+    .photo-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Footer */
+    .footer { border-top: 1px solid var(--line); }
+    .footer-inner {
+      display: flex;
+      align-items: end;
+      gap: 30px;
+      padding-block: 30px 22px;
+    }
+    .footer-title {
+      font: 400 19px/1.1 var(--serif);
+      letter-spacing: -.035em;
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding-block: 14px 18px;
+      border-top: 1px solid var(--line);
+      color: #999;
+      font-size: 10px;
+    }
+    .footer-press {
+      color: #aaa;
+      font-size: 9px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .footer-press:hover { color: var(--paper); }
+
+    @media (max-width: 850px) {
+      .header-inner {
+        flex-wrap: wrap;
+        gap: 14px 24px;
+        padding-block: 18px;
+      }
+      .nav {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 12px 22px;
+        padding-top: 13px;
+        border-top: 1px solid var(--line);
+      }
+      .interest-inner {
+        grid-template-columns: minmax(120px, .5fr) minmax(0, 1.5fr);
+        gap: 36px;
+      }
+    }
+    @media (max-width: 580px) {
+      :root { --pad: 24px; }
+      .wordmark { font-size: 18px; }
+      .hero { padding-block: 76px 78px; }
+      h1 { font-size: clamp(50px, 13vw, 72px); }
+      .interest-inner { grid-template-columns: 1fr; gap: 18px; }
+      .section-label { padding-top: 0; }
+      .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        margin-top: 28px;
+      }
+      .footer-inner { align-items: flex-start; }
+    }
+    @media (max-width: 390px) {
+      .gallery { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/" aria-label="João Miranda de Camargo — Home">João Miranda de Camargo</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/movies/">Movies</a>
+        <a href="/books/">Books</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell" aria-labelledby="page-title">
+      <h1 id="page-title">Other Interests</h1>
+    </section>
+
+    <section class="interest interest-light" aria-labelledby="dexis-title">
+      <div class="shell interest-inner">
+        <p class="section-label eyebrow">01 / Software &amp; infrastructure</p>
+        <div class="section-copy">
+          <h2 id="dexis-title">DEXIS</h2>
+          <p class="eyebrow" style="color:var(--accent); margin-top:-12px; margin-bottom:20px;">Data EXtraction &amp; Intelligent Structuring</p>
+          <p>
+            DEXIS is a data-transfer project developed through
+            <strong>Streamfold</strong>, focused on making the movement of
+            large, versioned datasets more efficient. Rather than treating
+            every updated folder as an entirely new delivery, DEXIS identifies
+            reusable content within files and divides data into
+            content-defined chunks.
+          </p>
+          <p>
+            By identifying which chunks are already available at the
+            destination, a transfer can focus on the data that is actually
+            missing. The project brings together content-defined
+            deduplication, adaptive compression and resumable transfers,
+            with potential applications in workflows involving VFX assets,
+            game builds, CAD/BIM files and scientific datasets.
+          </p>
+          <a class="text-link" href="https://streamfold.com.br/" target="_blank" rel="noopener noreferrer">
+            <span>Visit Streamfold</span><span aria-hidden="true">↗</span>
+          </a>
+          <div class="project-facts" aria-label="DEXIS technologies">
+            <span>Content-defined chunking</span>
+            <span>Deduplication</span>
+            <span>Adaptive compression</span>
+            <span>Resumable transfers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="interest interest-soft" aria-labelledby="oba-title">
+      <div class="shell interest-inner">
+        <p class="section-label eyebrow">02 / Astronomy</p>
+        <div class="section-copy">
+          <h2 id="oba-title">Brazilian Astronomy Olympiad</h2>
+          <p>
+            João participates in the Brazilian Astronomy and Astronautics
+            Olympiad (OBA), a competition that brings together his interest
+            in astronomy and physics with the challenge of applying
+            scientific knowledge beyond the classroom.
+          </p>
+          <p>
+            The gallery brings together photographs from OBA medal
+            presentations and award ceremonies.
+          </p>
+          <div class="gallery" aria-label="OBA photographs">
+            <figure class="gallery-item">
+              <div class="photo-frame">
+                <img src="/images/other-interests/oba-01.jpg" alt="Photograph from an OBA medal presentation." loading="lazy" decoding="async">
+              </div>
+            </figure>
+            <figure class="gallery-item">
+              <div class="photo-frame">
+                <img src="/images/other-interests/oba-02.jpg" alt="Photograph from an OBA award ceremony." loading="lazy" decoding="async">
+              </div>
+            </figure>
+            <figure class="gallery-item">
+              <div class="photo-frame">
+                <img src="/images/other-interests/oba-03.jpg" alt="Photograph related to João's participation in the OBA." loading="lazy" decoding="async">
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="interest interest-light" aria-labelledby="games-title">
+      <div class="shell interest-inner">
+        <p class="section-label eyebrow">03 / Programming &amp; interactive media</p>
+        <div class="section-copy">
+          <h2 id="games-title">Game Development</h2>
+          <p>
+            Game development is another area in which João combines
+            programming with visual and interactive design. One of his
+            central projects is <em>Desert Sons</em>, an independently
+            developed science-fiction game set in a vast, futuristic desert.
+          </p>
+          <p>
+            Developed in Unity, the project explores procedural world
+            generation and an open environment built around exploration,
+            survival and combat. Its landscape includes expansive dunes,
+            remote settlements, technological structures and buried ruins,
+            with systems for vehicles, characters and a changing day-and-night
+            cycle.
+          </p>
+          <p>
+            Building <em>Desert Sons</em> has involved both the creative
+            design of an immersive world and the technical work behind it:
+            procedural terrain, streamed environments, gameplay systems
+            and the tools needed to make a large world explorable.
+          </p>
+          <p class="project-status">
+            <strong>Development status</strong>
+            Development is currently paused, with no active work underway
+            at this time.
+          </p>
+          <a class="text-link" href="https://gamas12.itch.io/" target="_blank" rel="noopener noreferrer">
+            <span>Visit my itch.io</span><span aria-hidden="true">↗</span>
+          </a>
+          <div class="gallery" aria-label="Desert Sons and game development photographs">
+            <figure class="gallery-item">
+              <div class="photo-frame">
+                <img src="/images/other-interests/game-01.jpg" alt="Screenshot from Desert Sons." loading="lazy" decoding="async">
+              </div>
+            </figure>
+            <figure class="gallery-item">
+              <div class="photo-frame">
+                <img src="/images/other-interests/game-02.jpg" alt="Screenshot from a Desert Sons environment." loading="lazy" decoding="async">
+              </div>
+            </figure>
+            <figure class="gallery-item">
+              <div class="photo-frame">
+                <img src="/images/other-interests/game-03.jpg" alt="Screenshot from Desert Sons gameplay or development." loading="lazy" decoding="async">
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-inner">
+        <a class="footer-title" href="/">João Miranda de Camargo</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 João Miranda de Camargo</span>
+        <a class="footer-press" href="/press/">Press</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
