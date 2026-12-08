@@ -215,21 +215,11 @@
       overflow: hidden;
       background: #e9e5df;
     }
-    .portrait img, .portrait-placeholder { grid-area: 1 / 1; }
     .portrait img {
       position: relative;
       height: 100%;
       object-fit: cover;
       object-position: 50% 42%;
-    }
-    .portrait img[hidden] { display: none; }
-    .portrait-placeholder {
-      padding: 16px;
-      color: var(--muted);
-      font-size: 12px;
-      letter-spacing: .1em;
-      text-align: center;
-      text-transform: uppercase;
     }
 
     .topics { border-top: 1px solid var(--line); }
@@ -407,8 +397,7 @@
         <p class="bio">Nenhuma parte das obras apresentadas neste portfólio foi gerada por inteligência artificial.</p>
       </div>
       <figure class="portrait">
-        <span class="portrait-placeholder" aria-hidden="true">Retrato em breve</span>
-        <img src="/images/photos/about-portrait.jpg" width="620" height="775" alt="Retrato de João Miranda de Camargo" onerror="this.hidden = true">
+        <img src="/images/photos/about-portrait.jpg" width="620" height="775" alt="Retrato de João Miranda de Camargo">
       </figure>
     </section>
 
