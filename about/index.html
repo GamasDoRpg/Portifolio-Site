@@ -337,6 +337,28 @@
       h1 { margin-bottom: 23px; }
       .portrait { justify-self: start; max-width: 350px; }
     }
+
+    .signed-petitions { background: #faf9f6; color: #292822; font: 16px/1.55 Georgia, serif; padding-block: clamp(32px,6vw,90px); }
+    .petition-heading { font-size: clamp(44px,6vw,80px); }
+    .petition-intro { margin: 16px 0 36px; font-size: clamp(18px,2vw,23px); color: #585750; }
+    .petition-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 36px; }
+    .petition { border-top: 1px solid #bdbab2; padding-top: 16px; }
+    .petition-feature { grid-column: 2; grid-row: 1 / span 2; }
+    .petition-compact { display: grid; grid-template-columns: minmax(110px,.78fr) 1fr; align-items: center; gap: 20px; }
+    .petition img { height: auto; }
+    .petition-feature .petition-copy { margin-top: 18px; }
+    .petition-org,.petition-read { font: 12px/1.45 Arial,sans-serif; }
+    .petition-org { color: #615e57; margin-bottom: 8px; }
+    .petition h3 { margin: 0; font: 400 clamp(24px,2.4vw,36px)/1.08 var(--serif); letter-spacing: -.035em; }
+    .petition-feature h3 { font-size: clamp(32px,3.4vw,48px); }
+    .petition:is(:hover,:focus-visible) h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .12em; }
+    .petition-summary { margin-top: 10px; }
+    .petition-read { display: inline-block; margin-top: 14px; border-bottom: 1px solid #aaa69c; }
+    @media(max-width:760px){
+      .petition-grid { grid-template-columns: minmax(0,1fr); }
+      .petition-feature { grid-column: auto; grid-row: auto; }
+      .petition-compact { grid-template-columns: minmax(90px,.65fr) 1fr; }
+    }
   </style>
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="João Miranda de Camargo">
@@ -423,6 +445,27 @@
       </section>
 
     </div>
+
+    <section class="signed-petitions" id="petitions" aria-labelledby="petitions-title">
+      <div class="shell">
+        <h2 class="petition-heading" id="petitions-title">Signed petitions</h2>
+        <p class="petition-intro">João Miranda de Camargo has signed the following public statements and petitions.</p>
+        <div class="petition-grid">
+          <a class="petition petition-feature" href="https://superintelligence-statement.org/">
+        <img loading="lazy" decoding="async" src="/images/petitions/superintelligence.webp" alt="" width="1050" height="591">
+        <div class="petition-copy"><p class="petition-org">Future of Life Institute</p><h3>Statement on Superintelligence</h3><p class="petition-summary">A call for scientific consensus on safety and broad public support before superintelligence is developed.</p><span class="petition-read">Read the statement&nbsp; ↗</span></div>
+      </a>
+      <a class="petition petition-compact" href="https://pauseai.info/statement">
+        <img loading="lazy" decoding="async" src="/images/petitions/pauseai.webp" alt="" width="1050" height="698">
+        <div class="petition-copy"><p class="petition-org">PauseAI</p><h3>PauseAI Statement</h3><p class="petition-summary">An international treaty to pause the training of the most powerful AI systems.</p><span class="petition-read">Read the statement&nbsp; ↗</span></div>
+      </a>
+      <a class="petition petition-compact" href="https://www.stopkillerrobots.org/take-action/sign-our-petition-now/">
+        <img loading="lazy" decoding="async" src="/images/petitions/stop-killer-robots.webp" alt="" width="1050" height="590">
+        <div class="petition-copy"><p class="petition-org">Stop Killer Robots</p><h3>Stop Killer Robots</h3><p class="petition-summary">An international law to keep human control over the use of force.</p><span class="petition-read">Read the petition&nbsp; ↗</span></div>
+      </a>
+        </div>
+      </div>
+    </section>
 
     <section class="work" aria-labelledby="work-title">
       <div class="shell editorial-grid">
