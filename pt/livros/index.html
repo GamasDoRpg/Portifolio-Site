@@ -522,12 +522,19 @@ img { display: block; max-width: 100%; }
   .book-project-facts { grid-template-columns: 1fr 1fr; }
 }
 
-    .upcoming-book { border-top: 1px solid #e6e3dd; }
-  .upcoming-book .book-project-copy h2 { font-size: clamp(42px, 5.4vw, 70px); }
-  .upcoming-book article + article {
-    margin-top: clamp(36px, 5vw, 66px);
-    padding-top: clamp(36px, 5vw, 66px);
-    border-top: 1px solid #e6e3dd;
+  .upcoming-book { border-top: 1px solid #e6e3dd; }
+  .upcoming-books-heading {
+    margin-bottom: clamp(26px, 5vw, 60px);
+    font: 400 clamp(38px, 5vw, 66px)/1 var(--serif);
+    letter-spacing: -.055em;
+  }
+  .upcoming-book .short-fiction-card { align-items: start; }
+  .upcoming-book .short-fiction-card + .short-fiction-card {
+    margin-top: clamp(34px, 6vw, 74px);
+  }
+  .upcoming-book-detail {
+    margin-bottom: 0;
+    line-height: 1.8;
   }
 </style>
   <script type="application/ld+json">
@@ -902,18 +909,24 @@ img { display: block; max-width: 100%; }
     
     <section class="book-project-section upcoming-book" aria-labelledby="upcoming-books-title">
       <div class="shell">
-        <p class="book-project-kicker eyebrow" id="upcoming-books-title">Em breve</p>
-        <article class="book-project-copy" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
-          <h2 id="a-sonda-de-marte-title">A Sonda de Marte</h2>
-          <p class="book-project-byline">Por João Miranda de Camargo · J. M. Camargo</p>
-          <p class="book-project-description">Em 1986, astrônomos detectam um objeto vindo de fora do Sistema Solar. A princípio, parece um asteroide. Então ele começa a transmitir números primos por rádio. Quando os cálculos indicam que o objeto vai passar perto de Marte, cientistas e astronautas tentam descobrir se o planeta era seu destino desde o início.</p>
-          <p class="short-fiction-meta">Ficção científica · Parte 1 · Em desenvolvimento</p>
+        <h2 class="upcoming-books-heading" id="upcoming-books-title">Em breve</h2>
+
+        <article class="short-fiction-card" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
+          <p class="short-fiction-type eyebrow upcoming-book-detail">Ficção científica · Parte 1 · Em desenvolvimento</p>
+          <div class="short-fiction-copy">
+            <h3 id="a-sonda-de-marte-title">A Sonda de Marte</h3>
+            <p class="short-fiction-byline">Por João Miranda de Camargo · J. M. Camargo</p>
+            <p class="short-fiction-description">Em 1986, astrônomos detectam um objeto vindo de fora do Sistema Solar. A princípio, parece um asteroide. Então ele começa a transmitir números primos por rádio. Quando os cálculos indicam que o objeto vai passar perto de Marte, cientistas e astronautas tentam descobrir se o planeta era seu destino desde o início.</p>
+          </div>
         </article>
-        <article class="book-project-copy" id="disciplina" aria-labelledby="disciplina-title">
-          <h2 id="disciplina-title">Uma Guerra do Amanhã: Disciplina</h2>
-          <p class="book-project-byline">Por João Miranda de Camargo e Rafael Guth Franco</p>
-          <p class="book-project-description">Segundo volume de Uma Guerra do Amanhã, Disciplina dá continuidade à saga de ficção científica iniciada em O Início do Fim.</p>
-          <p class="short-fiction-meta">Ficção científica · Volume II · Em desenvolvimento</p>
+
+        <article class="short-fiction-card" id="disciplina" aria-labelledby="disciplina-title">
+          <p class="short-fiction-type eyebrow upcoming-book-detail">Ficção científica · Volume II · Em desenvolvimento</p>
+          <div class="short-fiction-copy">
+            <h3 id="disciplina-title">Uma Guerra do Amanhã: Disciplina</h3>
+            <p class="short-fiction-byline">Por João Miranda de Camargo e Rafael Guth Franco</p>
+            <p class="short-fiction-description">Segundo volume de Uma Guerra do Amanhã, Disciplina dá continuidade à saga de ficção científica iniciada em O Início do Fim.</p>
+          </div>
         </article>
       </div>
     </section>

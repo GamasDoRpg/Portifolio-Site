@@ -522,12 +522,19 @@ img { display: block; max-width: 100%; }
   .book-project-facts { grid-template-columns: 1fr 1fr; }
 }
 
-    .upcoming-book { border-top: 1px solid #e6e3dd; }
-  .upcoming-book .book-project-copy h2 { font-size: clamp(42px, 5.4vw, 70px); }
-  .upcoming-book article + article {
-    margin-top: clamp(36px, 5vw, 66px);
-    padding-top: clamp(36px, 5vw, 66px);
-    border-top: 1px solid #e6e3dd;
+  .upcoming-book { border-top: 1px solid #e6e3dd; }
+  .upcoming-books-heading {
+    margin-bottom: clamp(26px, 5vw, 60px);
+    font: 400 clamp(38px, 5vw, 66px)/1 var(--serif);
+    letter-spacing: -.055em;
+  }
+  .upcoming-book .short-fiction-card { align-items: start; }
+  .upcoming-book .short-fiction-card + .short-fiction-card {
+    margin-top: clamp(34px, 6vw, 74px);
+  }
+  .upcoming-book-detail {
+    margin-bottom: 0;
+    line-height: 1.8;
   }
 </style>
   <script type="application/ld+json">
@@ -903,19 +910,25 @@ img { display: block; max-width: 100%; }
     
     <section class="book-project-section upcoming-book" aria-labelledby="upcoming-books-title">
       <div class="shell">
-        <p class="book-project-kicker eyebrow" id="upcoming-books-title">Coming Next</p>
-        <article class="book-project-copy" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
-          <h2 id="a-sonda-de-marte-title">A Sonda de Marte</h2>
-          <p class="book-project-original-note">English title: <em>The Mars Probe</em></p>
-          <p class="book-project-byline">By João Miranda de Camargo · J. M. Camargo</p>
-          <p class="book-project-description">In 1986, astronomers detect an object from outside the Solar System. At first it looks like an asteroid. Then it starts broadcasting prime numbers over the radio. When calculations show it will pass close to Mars, scientists and astronauts try to find out whether the planet was its destination all along.</p>
-          <p class="short-fiction-meta">Science fiction · Part 1 · In development</p>
+        <h2 class="upcoming-books-heading" id="upcoming-books-title">Coming Next</h2>
+
+        <article class="short-fiction-card" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
+          <p class="short-fiction-type eyebrow upcoming-book-detail">Science fiction · Part 1 · In development</p>
+          <div class="short-fiction-copy">
+            <h3 id="a-sonda-de-marte-title">A Sonda de Marte</h3>
+            <p class="short-fiction-original-title">English title: <em>The Mars Probe</em></p>
+            <p class="short-fiction-byline">By João Miranda de Camargo · J. M. Camargo</p>
+            <p class="short-fiction-description">In 1986, astronomers detect an object from outside the Solar System. At first it looks like an asteroid. Then it starts broadcasting prime numbers over the radio. When calculations show it will pass close to Mars, scientists and astronauts try to find out whether the planet was its destination all along.</p>
+          </div>
         </article>
-        <article class="book-project-copy" id="disciplina" aria-labelledby="disciplina-title">
-          <h2 id="disciplina-title">Tomorrow’s War: Discipline</h2>
-          <p class="book-project-byline">By João Miranda de Camargo and Rafael Guth Franco</p>
-          <p class="book-project-description">The second volume of Tomorrow’s War continues the science fiction saga that began with The Beginning of the End.</p>
-          <p class="short-fiction-meta">Science fiction · Volume II · In development</p>
+
+        <article class="short-fiction-card" id="disciplina" aria-labelledby="disciplina-title">
+          <p class="short-fiction-type eyebrow upcoming-book-detail">Science fiction · Volume II · In development</p>
+          <div class="short-fiction-copy">
+            <h3 id="disciplina-title">Tomorrow’s War: Discipline</h3>
+            <p class="short-fiction-byline">By João Miranda de Camargo and Rafael Guth Franco</p>
+            <p class="short-fiction-description">The second volume of Tomorrow’s War continues the science fiction saga that began with The Beginning of the End.</p>
+          </div>
         </article>
       </div>
     </section>
