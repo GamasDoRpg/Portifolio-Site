@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Books | João Miranda de Camargo</title>
-  <meta name="description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, the free short story The Species, and A Sonda de Marte, a work in development.">
+  <meta name="description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, The Species and upcoming projects Discipline and A Sonda de Marte.">
   <meta name="author" content="João Miranda de Camargo">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -524,6 +524,11 @@ img { display: block; max-width: 100%; }
 
     .upcoming-book { border-top: 1px solid #e6e3dd; }
   .upcoming-book .book-project-copy h2 { font-size: clamp(42px, 5.4vw, 70px); }
+  .upcoming-book article + article {
+    margin-top: clamp(36px, 5vw, 66px);
+    padding-top: clamp(36px, 5vw, 66px);
+    border-top: 1px solid #e6e3dd;
+  }
 </style>
   <script type="application/ld+json">
 {
@@ -573,9 +578,14 @@ img { display: block; max-width: 100%; }
       "genre": "Dystopian science fiction",
       "url": "https://ugda.com.br/",
       "inLanguage": "pt-BR",
-      "hasPart": {
-        "@id": "https://ogramac.com.br/#volume-1"
-      },
+      "hasPart": [
+        {
+          "@id": "https://ogramac.com.br/#volume-1"
+        },
+        {
+          "@id": "https://ogramac.com.br/#volume-2"
+        }
+      ],
       "author": [
         {
           "@id": "https://ogramac.com.br/#person"
@@ -644,7 +654,7 @@ img { display: block; max-width: 100%; }
       "@id": "https://ogramac.com.br/books/#webpage",
       "url": "https://ogramac.com.br/books/",
       "name": "Books | João Miranda de Camargo",
-      "description": "Books and fiction by João Miranda de Camargo, including Tomorrow’s War, the free short story The Species, and A Sonda de Marte, a work in development.",
+      "description": "Books and fiction by João Miranda de Camargo, including Tomorrow’s War, The Species and upcoming projects Discipline and A Sonda de Marte.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://ogramac.com.br/#website"
@@ -667,6 +677,9 @@ img { display: block; max-width: 100%; }
         },
         {
           "@id": "https://ogramac.com.br/books/#a-sonda-de-marte"
+        },
+        {
+          "@id": "https://ogramac.com.br/#volume-2"
         }
       ],
       "dateModified": "2026-12-08"
@@ -724,6 +737,30 @@ img { display: block; max-width: 100%; }
       "genre": "Science fiction",
       "creativeWorkStatus": "In development",
       "url": "https://ogramac.com.br/books/#a-sonda-de-marte"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://ogramac.com.br/#volume-2",
+      "name": "Uma Guerra do Amanhã: Disciplina",
+      "alternateName": "Tomorrow’s War: Discipline",
+      "description": "The second volume of Tomorrow’s War continues the science fiction saga that began with The Beginning of the End.",
+      "author": [
+        {
+          "@id": "https://ogramac.com.br/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Rafael Guth Franco"
+        }
+      ],
+      "inLanguage": "pt-BR",
+      "genre": "Dystopian science fiction",
+      "creativeWorkStatus": "In development",
+      "position": 2,
+      "isPartOf": {
+        "@id": "https://ogramac.com.br/#tomorrows-war"
+      },
+      "url": "https://ogramac.com.br/books/#disciplina"
     }
   ]
 }
@@ -731,7 +768,7 @@ img { display: block; max-width: 100%; }
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="João Miranda de Camargo">
   <meta property="og:title" content="Books | João Miranda de Camargo">
-  <meta property="og:description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, the free short story The Species, and A Sonda de Marte, a work in development.">
+  <meta property="og:description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, The Species and upcoming projects Discipline and A Sonda de Marte.">
   <meta property="og:url" content="https://ogramac.com.br/books/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
@@ -742,7 +779,7 @@ img { display: block; max-width: 100%; }
   <meta property="og:image:alt" content="Cover of Uma Guerra do Amanhã: O Início do Fim">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Books | João Miranda de Camargo">
-  <meta name="twitter:description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, the free short story The Species, and A Sonda de Marte, a work in development.">
+  <meta name="twitter:description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, The Species and upcoming projects Discipline and A Sonda de Marte.">
   <meta name="twitter:image" content="https://ogramac.com.br/images/projects/ugda/o-inicio-do-fim-cover.jpg">
   <meta name="twitter:image:alt" content="Cover of Uma Guerra do Amanhã: O Início do Fim">
 </head>
@@ -864,16 +901,22 @@ img { display: block; max-width: 100%; }
       </div>
     </section>
     
-    <section class="book-project-section upcoming-book" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
+    <section class="book-project-section upcoming-book" aria-labelledby="upcoming-books-title">
       <div class="shell">
-        <div class="book-project-copy">
-          <p class="book-project-kicker eyebrow">Coming Next</p>
+        <p class="book-project-kicker eyebrow" id="upcoming-books-title">Coming Next</p>
+        <article class="book-project-copy" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
           <h2 id="a-sonda-de-marte-title">A Sonda de Marte</h2>
           <p class="book-project-original-note">English title: <em>The Mars Probe</em></p>
           <p class="book-project-byline">By João Miranda de Camargo · J. M. Camargo</p>
           <p class="book-project-description">In 1986, astronomers detect an object from outside the Solar System. At first it looks like an asteroid. Then it starts broadcasting prime numbers over the radio. When calculations show it will pass close to Mars, scientists and astronauts try to find out whether the planet was its destination all along.</p>
           <p class="short-fiction-meta">Science fiction · Part 1 · In development</p>
-        </div>
+        </article>
+        <article class="book-project-copy" id="disciplina" aria-labelledby="disciplina-title">
+          <h2 id="disciplina-title">Tomorrow’s War: Discipline</h2>
+          <p class="book-project-byline">By João Miranda de Camargo and Rafael Guth Franco</p>
+          <p class="book-project-description">The second volume of Tomorrow’s War continues the science fiction saga that began with The Beginning of the End.</p>
+          <p class="short-fiction-meta">Science fiction · Volume II · In development</p>
+        </article>
       </div>
     </section>
 
