@@ -26,7 +26,9 @@
         "J. M. Camargo"
       ],
       "url": "https://ogramac.com.br/",
-      "image": "https://ogramac.com.br/images/photos/about-portrait.jpg",
+      "image": {
+        "@id": "https://ogramac.com.br/images/photos/about-portrait.jpg#image"
+      },
       "jobTitle": [
         "Writer",
         "Screenwriter"
@@ -86,7 +88,10 @@
       "breadcrumb": {
         "@id": "https://ogramac.com.br/pt/sobre/#breadcrumb"
       },
-      "dateModified": "2026-12-08"
+      "dateModified": "2026-12-08",
+      "primaryImageOfPage": {
+        "@id": "https://ogramac.com.br/images/photos/about-portrait.jpg#image"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -105,6 +110,19 @@
           "item": "https://ogramac.com.br/pt/sobre/"
         }
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://ogramac.com.br/images/photos/about-portrait.jpg#image",
+      "contentUrl": "https://ogramac.com.br/images/photos/about-portrait.jpg",
+      "encodingFormat": "image/jpeg",
+      "width": 620,
+      "height": 775,
+      "caption": "João Miranda de Camargo, coautor de Uma Guerra do Amanhã.",
+      "description": "João Miranda de Camargo, de terno escuro e gravata vermelha, gesticula diante de um quadro.",
+      "about": {
+        "@id": "https://ogramac.com.br/#person"
+      }
     }
   ]
 }
@@ -206,20 +224,15 @@
       color: #4e4b47;
     }
     .portrait {
-      display: grid;
-      place-items: center;
       width: 100%;
       max-width: 390px;
       justify-self: end;
-      aspect-ratio: 4 / 5;
-      overflow: hidden;
-      background: #e9e5df;
     }
-    .portrait img {
-      position: relative;
-      height: 100%;
-      object-fit: cover;
-      object-position: 50% 42%;
+    .portrait img { height: auto; }
+    .portrait figcaption {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 13px;
     }
 
     .topics { border-top: 1px solid var(--line); }
@@ -361,12 +374,12 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="620">
   <meta property="og:image:height" content="775">
-  <meta property="og:image:alt" content="Retrato de João Miranda de Camargo">
+  <meta property="og:image:alt" content="João Miranda de Camargo, de terno escuro e gravata vermelha, gesticula diante de um quadro.">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Sobre | João Miranda de Camargo">
   <meta name="twitter:description" content="Biografia de João Miranda de Camargo, escritor e roteirista brasileiro. Conheça Uma Guerra do Amanhã, seus projetos de cinema, o DEXIS e seu interesse por astronomia.">
   <meta name="twitter:image" content="https://ogramac.com.br/images/photos/about-portrait.jpg">
-  <meta name="twitter:image:alt" content="Retrato de João Miranda de Camargo">
+  <meta name="twitter:image:alt" content="João Miranda de Camargo, de terno escuro e gravata vermelha, gesticula diante de um quadro.">
 </head>
 <body>
   <a class="skip" href="#main">Ir para o conteúdo</a>
@@ -397,7 +410,8 @@
         <p class="bio">Nenhuma parte das obras apresentadas neste portfólio foi gerada por inteligência artificial.</p>
       </div>
       <figure class="portrait">
-        <img src="/images/photos/about-portrait.jpg" width="620" height="775" alt="Retrato de João Miranda de Camargo">
+        <img src="/images/photos/about-portrait.jpg" width="620" height="775" alt="João Miranda de Camargo, de terno escuro e gravata vermelha, gesticula diante de um quadro.">
+        <figcaption>João Miranda de Camargo, coautor de Uma Guerra do Amanhã.</figcaption>
       </figure>
     </section>
 
