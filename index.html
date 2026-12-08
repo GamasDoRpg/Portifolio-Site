@@ -85,7 +85,10 @@
     .feature-hero-image:hover img, .gallery-image:hover img { transform: scale(1.025); }
     .image-frame.is-empty { display: grid; place-items: center; }
     .image-frame.is-empty::after { content: ""; }
-    .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
+    .gallery { display: grid; grid-template-columns: 1.15fr repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
+    .gallery-lead { grid-row: span 2; }
+    .gallery-lead .gallery-image { aspect-ratio: 607 / 911; }
+    .gallery-lead figcaption { margin-top: 8px; font-size: 13px; }
     .gallery-item { min-width: 0; }
     .gallery-image { width: 100%; aspect-ratio: 1.2 / 1; overflow: hidden; background: #f4f4f2; }
     
@@ -129,6 +132,7 @@
       .featured { padding-block: 78px 94px; }
       h2 { font-size: clamp(43px, 11vw, 60px); }
       .feature-hero-image { aspect-ratio: 1.25 / 1; }
+      .gallery-lead { grid-column: 1 / -1; grid-row: auto; width: min(100%, 420px); justify-self: center; }
       .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
       .gallery-image { aspect-ratio: 1.35 / 1; }
       .about { padding-block: 84px; }
@@ -507,6 +511,23 @@
         "@type": "WebPage",
         "url": "https://ugda.com.br/"
       }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://ogramac.com.br/images/projects/ugda/ugda-03.JPG#image",
+      "contentUrl": "https://ogramac.com.br/images/projects/ugda/ugda-03.JPG",
+      "width": 607,
+      "height": 911,
+      "caption": "João Miranda de Camargo with the first volume of Tomorrow’s War.",
+      "description": "João Miranda de Camargo, wearing a suit and glasses, holds up the cover of O Início do Fim.",
+      "about": [
+        {
+          "@id": "https://ogramac.com.br/#person"
+        },
+        {
+          "@id": "https://ogramac.com.br/#volume-1"
+        }
+      ]
     }
   ]
 }
@@ -576,12 +597,10 @@
             <a class="text-link" href="/books/#tomorrows-war"><span>Explore the book</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <figure class="feature-hero-image image-frame">
-          <img src="/images/projects/ugda/ugda-01.JPG" width="1366" height="911" alt="Photograph associated with Tomorrow's War, a science-fiction trilogy by João Miranda de Camargo and Rafael Guth Franco." decoding="async" loading="lazy" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
-        </figure>
         <div class="gallery" aria-label="Photographs from Tomorrow's War">
+          <figure class="gallery-item gallery-lead" id="ugda-03"><div class="gallery-image image-frame"><img src="/images/projects/ugda/ugda-03.JPG" width="607" height="911" alt="João Miranda de Camargo, wearing a suit and glasses, holds up the cover of O Início do Fim." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();"></div><figcaption>João Miranda de Camargo with the first volume of Tomorrow’s War.</figcaption></figure>
+          <figure class="gallery-item"><div class="gallery-image image-frame"><img src="/images/projects/ugda/ugda-01.JPG" width="1366" height="911" alt="Photograph associated with Tomorrow's War, a science-fiction trilogy by João Miranda de Camargo and Rafael Guth Franco." decoding="async" loading="lazy" onerror="this.parentElement.classList.add('is-empty'); this.remove();"></div></figure>
           <figure class="gallery-item"><div class="gallery-image image-frame"><img src="/images/projects/ugda/ugda-02.jpg" width="1366" height="911" alt="Additional project photograph associated with Tomorrow's War." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();"></div></figure>
-          <figure class="gallery-item"><div class="gallery-image image-frame"><img src="/images/projects/ugda/ugda-03.JPG" width="607" height="911" alt="Additional project photograph associated with Tomorrow's War." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();"></div></figure>
           <figure class="gallery-item"><div class="gallery-image image-frame"><img src="/images/projects/ugda/ugda-04.JPG" width="1366" height="911" alt="Additional project photograph associated with Tomorrow's War." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();"></div></figure>
           <figure class="gallery-item"><div class="gallery-image image-frame"><img src="/images/projects/ugda/ugda-05.JPG" width="1366" height="911" alt="Additional project photograph associated with Tomorrow's War." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();"></div></figure>
         </div>
