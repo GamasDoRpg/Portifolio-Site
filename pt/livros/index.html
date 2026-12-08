@@ -522,19 +522,40 @@ img { display: block; max-width: 100%; }
   .book-project-facts { grid-template-columns: 1fr 1fr; }
 }
 
-  .upcoming-book { border-top: 1px solid #e6e3dd; }
   .upcoming-books-heading {
     margin-bottom: clamp(26px, 5vw, 60px);
     font: 400 clamp(38px, 5vw, 66px)/1 var(--serif);
     letter-spacing: -.055em;
   }
-  .upcoming-book .short-fiction-card { align-items: start; }
-  .upcoming-book .short-fiction-card + .short-fiction-card {
-    margin-top: clamp(34px, 6vw, 74px);
+  .upcoming-book .short-fiction-card {
+    align-items: start;
+    padding-top: 0;
+    border-top: 0;
   }
   .upcoming-book-detail {
-    margin-bottom: 0;
+    margin: 0;
+    padding-inline-start: 16px;
+    border-inline-start: 1px solid #cfc8bb;
     line-height: 1.8;
+  }
+  .upcoming-book-reversed .short-fiction-card {
+    grid-template-columns: minmax(0, 1.52fr) minmax(150px, .48fr);
+  }
+  .upcoming-book-reversed .short-fiction-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .upcoming-book-reversed .upcoming-book-detail {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  @media (max-width: 580px) {
+    .upcoming-book-reversed .short-fiction-card { grid-template-columns: 1fr; }
+    .upcoming-book-reversed .short-fiction-copy,
+    .upcoming-book-reversed .upcoming-book-detail {
+      grid-column: auto;
+      grid-row: auto;
+    }
   }
 </style>
   <script type="application/ld+json">
@@ -907,28 +928,32 @@ img { display: block; max-width: 100%; }
       </div>
     </section>
     
-    <section class="book-project-section upcoming-book" aria-labelledby="upcoming-books-title">
-      <div class="shell">
+    <section class="upcoming-book" aria-labelledby="upcoming-books-title">
+      <article class="book-project-section" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
+        <div class="shell">
         <h2 class="upcoming-books-heading" id="upcoming-books-title">Em breve</h2>
-
-        <article class="short-fiction-card" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
-          <p class="short-fiction-type eyebrow upcoming-book-detail">Ficção científica · Parte 1 · Em desenvolvimento</p>
-          <div class="short-fiction-copy">
-            <h3 id="a-sonda-de-marte-title">A Sonda de Marte</h3>
-            <p class="short-fiction-byline">Por João Miranda de Camargo · J. M. Camargo</p>
-            <p class="short-fiction-description">Em 1986, astrônomos detectam um objeto vindo de fora do Sistema Solar. A princípio, parece um asteroide. Então ele começa a transmitir números primos por rádio. Quando os cálculos indicam que o objeto vai passar perto de Marte, cientistas e astronautas tentam descobrir se o planeta era seu destino desde o início.</p>
+          <div class="short-fiction-card">
+            <p class="short-fiction-type eyebrow upcoming-book-detail">Ficção científica · Parte 1 · Em desenvolvimento</p>
+            <div class="short-fiction-copy">
+              <h3 id="a-sonda-de-marte-title">A Sonda de Marte</h3>
+              <p class="short-fiction-byline">Por João Miranda de Camargo · J. M. Camargo</p>
+              <p class="short-fiction-description">Em 1986, astrônomos detectam um objeto vindo de fora do Sistema Solar. A princípio, parece um asteroide. Então ele começa a transmitir números primos por rádio. Quando os cálculos indicam que o objeto vai passar perto de Marte, cientistas e astronautas tentam descobrir se o planeta era seu destino desde o início.</p>
+            </div>
           </div>
-        </article>
-
-        <article class="short-fiction-card" id="disciplina" aria-labelledby="disciplina-title">
-          <p class="short-fiction-type eyebrow upcoming-book-detail">Ficção científica · Volume II · Em desenvolvimento</p>
-          <div class="short-fiction-copy">
-            <h3 id="disciplina-title">Uma Guerra do Amanhã: Disciplina</h3>
-            <p class="short-fiction-byline">Por João Miranda de Camargo e Rafael Guth Franco</p>
-            <p class="short-fiction-description">Segundo volume de Uma Guerra do Amanhã, Disciplina dá continuidade à saga de ficção científica iniciada em O Início do Fim.</p>
+        </div>
+      </article>
+      <article class="short-fiction-section upcoming-book-reversed" id="disciplina" aria-labelledby="disciplina-title">
+        <div class="shell">
+          <div class="short-fiction-card">
+            <p class="short-fiction-type eyebrow upcoming-book-detail">Ficção científica · Volume II · Em desenvolvimento</p>
+            <div class="short-fiction-copy">
+              <h3 id="disciplina-title">Uma Guerra do Amanhã: Disciplina</h3>
+              <p class="short-fiction-byline">Por João Miranda de Camargo e Rafael Guth Franco</p>
+              <p class="short-fiction-description">Segundo volume de Uma Guerra do Amanhã, Disciplina dá continuidade à saga de ficção científica iniciada em O Início do Fim.</p>
+            </div>
           </div>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
   </main>

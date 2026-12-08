@@ -522,19 +522,40 @@ img { display: block; max-width: 100%; }
   .book-project-facts { grid-template-columns: 1fr 1fr; }
 }
 
-  .upcoming-book { border-top: 1px solid #e6e3dd; }
   .upcoming-books-heading {
     margin-bottom: clamp(26px, 5vw, 60px);
     font: 400 clamp(38px, 5vw, 66px)/1 var(--serif);
     letter-spacing: -.055em;
   }
-  .upcoming-book .short-fiction-card { align-items: start; }
-  .upcoming-book .short-fiction-card + .short-fiction-card {
-    margin-top: clamp(34px, 6vw, 74px);
+  .upcoming-book .short-fiction-card {
+    align-items: start;
+    padding-top: 0;
+    border-top: 0;
   }
   .upcoming-book-detail {
-    margin-bottom: 0;
+    margin: 0;
+    padding-inline-start: 16px;
+    border-inline-start: 1px solid #cfc8bb;
     line-height: 1.8;
+  }
+  .upcoming-book-reversed .short-fiction-card {
+    grid-template-columns: minmax(0, 1.52fr) minmax(150px, .48fr);
+  }
+  .upcoming-book-reversed .short-fiction-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .upcoming-book-reversed .upcoming-book-detail {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  @media (max-width: 580px) {
+    .upcoming-book-reversed .short-fiction-card { grid-template-columns: 1fr; }
+    .upcoming-book-reversed .short-fiction-copy,
+    .upcoming-book-reversed .upcoming-book-detail {
+      grid-column: auto;
+      grid-row: auto;
+    }
   }
 </style>
   <script type="application/ld+json">
@@ -908,29 +929,33 @@ img { display: block; max-width: 100%; }
       </div>
     </section>
     
-    <section class="book-project-section upcoming-book" aria-labelledby="upcoming-books-title">
-      <div class="shell">
+    <section class="upcoming-book" aria-labelledby="upcoming-books-title">
+      <article class="book-project-section" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
+        <div class="shell">
         <h2 class="upcoming-books-heading" id="upcoming-books-title">Coming Next</h2>
-
-        <article class="short-fiction-card" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
-          <p class="short-fiction-type eyebrow upcoming-book-detail">Science fiction · Part 1 · In development</p>
-          <div class="short-fiction-copy">
-            <h3 id="a-sonda-de-marte-title">A Sonda de Marte</h3>
-            <p class="short-fiction-original-title">English title: <em>The Mars Probe</em></p>
-            <p class="short-fiction-byline">By João Miranda de Camargo · J. M. Camargo</p>
-            <p class="short-fiction-description">In 1986, astronomers detect an object from outside the Solar System. At first it looks like an asteroid. Then it starts broadcasting prime numbers over the radio. When calculations show it will pass close to Mars, scientists and astronauts try to find out whether the planet was its destination all along.</p>
+          <div class="short-fiction-card">
+            <p class="short-fiction-type eyebrow upcoming-book-detail">Science fiction · Part 1 · In development</p>
+            <div class="short-fiction-copy">
+              <h3 id="a-sonda-de-marte-title">A Sonda de Marte</h3>
+              <p class="short-fiction-original-title">English title: <em>The Mars Probe</em></p>
+              <p class="short-fiction-byline">By João Miranda de Camargo · J. M. Camargo</p>
+              <p class="short-fiction-description">In 1986, astronomers detect an object from outside the Solar System. At first it looks like an asteroid. Then it starts broadcasting prime numbers over the radio. When calculations show it will pass close to Mars, scientists and astronauts try to find out whether the planet was its destination all along.</p>
+            </div>
           </div>
-        </article>
-
-        <article class="short-fiction-card" id="disciplina" aria-labelledby="disciplina-title">
-          <p class="short-fiction-type eyebrow upcoming-book-detail">Science fiction · Volume II · In development</p>
-          <div class="short-fiction-copy">
-            <h3 id="disciplina-title">Tomorrow’s War: Discipline</h3>
-            <p class="short-fiction-byline">By João Miranda de Camargo and Rafael Guth Franco</p>
-            <p class="short-fiction-description">The second volume of Tomorrow’s War continues the science fiction saga that began with The Beginning of the End.</p>
+        </div>
+      </article>
+      <article class="short-fiction-section upcoming-book-reversed" id="disciplina" aria-labelledby="disciplina-title">
+        <div class="shell">
+          <div class="short-fiction-card">
+            <p class="short-fiction-type eyebrow upcoming-book-detail">Science fiction · Volume II · In development</p>
+            <div class="short-fiction-copy">
+              <h3 id="disciplina-title">Tomorrow’s War: Discipline</h3>
+              <p class="short-fiction-byline">By João Miranda de Camargo and Rafael Guth Franco</p>
+              <p class="short-fiction-description">The second volume of Tomorrow’s War continues the science fiction saga that began with The Beginning of the End.</p>
+            </div>
           </div>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
   </main>
