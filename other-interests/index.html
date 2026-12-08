@@ -9,6 +9,9 @@
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://ogramac.com.br/other-interests/">
+  <link rel="alternate" hreflang="en" href="https://ogramac.com.br/other-interests/">
+  <link rel="alternate" hreflang="pt-BR" href="https://ogramac.com.br/pt/outros-interesses/">
+  <link rel="alternate" hreflang="x-default" href="https://ogramac.com.br/other-interests/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="João Miranda de Camargo">
@@ -108,6 +111,9 @@
       letter-spacing: -.035em;
       white-space: nowrap;
     }
+    .languages { display:flex; align-items:center; gap:8px; color:#999; font-size:10px; font-weight:600; letter-spacing:.12em; white-space:nowrap; }
+    .languages a { color:#999; transition:color .2s ease; }
+    .languages a[aria-current="page"], .languages a:hover { color:var(--paper); }
     .nav {
       display: flex;
       align-items: center;
@@ -318,6 +324,9 @@
         <a href="/books/">Books</a>
         <a href="/about/">About</a>
         <a href="/contact/">Contact</a>
+      </nav>
+      <nav class="languages" aria-label="Language">
+        <a href="/other-interests/" lang="en" hreflang="en" aria-current="page">EN</a><span aria-hidden="true">/</span><a href="/pt/outros-interesses/" lang="pt-BR" hreflang="pt-BR">PT</a>
       </nav>
     </div>
   </header>
