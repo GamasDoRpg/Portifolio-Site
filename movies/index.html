@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Movies | João Miranda de Camargo</title>
-  <meta name="description" content="Film projects and screenwriting by João Miranda de Camargo.">
+  <title>Films &amp; Screenplays | João Miranda de Camargo</title>
+  <meta name="description" content="Original screenplays and film projects by João Miranda de Camargo, including Ascensus, a psychological thriller, and Beyond the Sea, a drama.">
   <meta name="author" content="João Miranda de Camargo">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -406,24 +406,123 @@
   .interior-feature-copy h2 { margin-top: 10px; }
 }
 
+  
+/* Films page — alternating screenplay sections */
+.films-intro {
+  padding-block: clamp(104px, 14vw, 190px) clamp(68px, 8vw, 110px);
+}
+.films-kicker { margin-bottom: 22px; color: var(--muted); }
+.films-intro h1 {
+  max-width: none;
+  font-family: var(--serif);
+  font-size: clamp(64px, 10vw, 138px);
+  font-weight: 400;
+  line-height: .94;
+  letter-spacing: -.075em;
+}
+.project-section { padding-block: clamp(76px, 10vw, 138px); }
+.project-section--warm { background: #F4F3F0; }
+.project-section--white { background: #fff; }
+.project-grid {
+  display: grid;
+  grid-template-columns: minmax(270px, .88fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(46px, 7vw, 100px);
+}
+.project-artwork {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 210 / 297;
+  justify-self: start;
+  overflow: hidden;
+  background: #e9e7e2;
+}
+.project-artwork img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.project-artwork.is-empty::after {
+  content: attr(data-placeholder);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  color: #77736d;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  line-height: 1.8;
+  text-align: center;
+  text-transform: uppercase;
+}
+.project-copy { max-width: 760px; }
+.project-kicker { margin-bottom: 22px; color: var(--accent); }
+.project-copy h2 {
+  margin-bottom: 28px;
+  font-family: var(--serif);
+  font-size: clamp(54px, 7vw, 94px);
+  font-weight: 400;
+  line-height: .98;
+  letter-spacing: -.07em;
+}
+.project-description {
+  max-width: 690px;
+  color: #505050;
+  font: 400 clamp(19px, 2.1vw, 25px)/1.65 var(--serif);
+  letter-spacing: -.015em;
+}
+.technical-heading { margin-top: clamp(38px, 5vw, 62px); margin-bottom: 15px; color: var(--muted); }
+.technical-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid rgba(90,85,77,.2);
+}
+.technical-item { min-width: 0; padding: 15px 18px 15px 0; border-bottom: 1px solid rgba(90,85,77,.2); }
+.technical-item dt {
+  margin-bottom: 5px;
+  color: #88837b;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.technical-item dd { color: #33312e; font-size: 13px; line-height: 1.65; overflow-wrap: anywhere; }
+.project-credit { margin-top: 22px; color: #88837b; font-size: 11px; line-height: 1.8; }
+@media (max-width: 850px) {
+  .project-grid { grid-template-columns: minmax(230px, .8fr) minmax(0, 1.2fr); gap: 36px; }
+  .project-artwork { max-width: 360px; }
+  .project-copy h2 { font-size: clamp(48px, 7vw, 72px); }
+}
+@media (max-width: 620px) {
+  .films-intro { padding-block: 76px 64px; }
+  .films-intro h1 { font-size: clamp(60px, 16vw, 88px); }
+  .project-section { padding-block: 58px 70px; }
+  .project-grid { grid-template-columns: 1fr; gap: 36px; }
+  .project-artwork { width: min(88%, 340px); max-width: none; }
+  .project-copy h2 { font-size: clamp(52px, 13vw, 72px); }
+  .project-description { font-size: 20px; }
+  .technical-list { grid-template-columns: 1fr 1fr; }
+}
+
   </style>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='23' fill='%2323211e'%3EJMC%3C/text%3E%3C/svg%3E">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="João Miranda de Camargo">
-  <meta property="og:title" content="Movies | João Miranda de Camargo">
-  <meta property="og:description" content="Film projects and screenwriting by João Miranda de Camargo.">
+  <meta property="og:title" content="Films &amp; Screenplays | João Miranda de Camargo">
+  <meta property="og:description" content="Original screenplays and film projects by João Miranda de Camargo, including Ascensus, a psychological thriller, and Beyond the Sea, a drama.">
   <meta property="og:url" content="https://ogramac.com.br/movies/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
   <meta property="og:image" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
   <meta property="og:image:secure_url" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="Portrait of João Miranda de Camargo.">
+  <meta property="og:image:alt" content="Portrait of João Miranda de Camargo, Brazilian writer and screenwriter.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Movies | João Miranda de Camargo">
-  <meta name="twitter:description" content="Film projects and screenwriting by João Miranda de Camargo.">
+  <meta name="twitter:title" content="Films &amp; Screenplays | João Miranda de Camargo">
+  <meta name="twitter:description" content="Original screenplays and film projects by João Miranda de Camargo, including Ascensus, a psychological thriller, and Beyond the Sea, a drama.">
   <meta name="twitter:image" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
-  <script type="application/ld+json">{
+  <meta name="twitter:image:alt" content="Portrait of João Miranda de Camargo, Brazilian writer and screenwriter.">
+  <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -450,14 +549,18 @@
       "@type": "CollectionPage",
       "@id": "https://ogramac.com.br/movies/#webpage",
       "url": "https://ogramac.com.br/movies/",
-      "name": "Movies | João Miranda de Camargo",
-      "description": "Film projects and screenwriting by João Miranda de Camargo.",
+      "name": "Films & Screenplays | João Miranda de Camargo",
+      "description": "Original screenplays and film projects by João Miranda de Camargo, including Ascensus, a psychological thriller, and Beyond the Sea, a drama.",
       "inLanguage": "en",
+      "dateModified": "2026-12-08",
       "isPartOf": {
         "@id": "https://ogramac.com.br/#website"
       },
       "about": {
         "@id": "https://ogramac.com.br/#person"
+      },
+      "mainEntity": {
+        "@id": "https://ogramac.com.br/movies/#projects"
       },
       "breadcrumb": {
         "@id": "https://ogramac.com.br/movies/#breadcrumb"
@@ -476,13 +579,65 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Movies",
+          "name": "Films",
           "item": "https://ogramac.com.br/movies/"
         }
       ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://ogramac.com.br/movies/#projects",
+      "name": "Screenplay projects by João Miranda de Camargo",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://ogramac.com.br/#ascensus"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://ogramac.com.br/#beyond-the-sea"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ogramac.com.br/#ascensus",
+      "name": "Ascensus",
+      "url": "https://ogramac.com.br/movies/#ascensus",
+      "author": {
+        "@id": "https://ogramac.com.br/#person"
+      },
+      "description": "After Eleanor's death, Audrey is left with a night she cannot remember and questions she cannot answer. When footage from that evening resurfaces, she begins retracing the hours through recordings, messages and the memories of those who were there. Each new fragment brings her closer to the truth — while making her own recollections harder to trust.",
+      "genre": [
+        "Psychological drama",
+        "Thriller"
+      ],
+      "creativeWorkStatus": "In development"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ogramac.com.br/#beyond-the-sea",
+      "name": "Beyond the Sea",
+      "alternateName": "Além do Mar",
+      "url": "https://ogramac.com.br/movies/#beyond-the-sea",
+      "author": {
+        "@id": "https://ogramac.com.br/#person"
+      },
+      "description": "After 742 days alone on a remote island, Calisto has built a quiet life shaped by the sea. When a young man washes ashore with no memory of how he arrived, her solitude gives way to an unexpected connection. But as he begins to imagine a life beyond the island, Calisto is forced to confront the possibility that the world she has always known may not be the only one waiting for her.",
+      "genre": "Drama",
+      "creativeWorkStatus": "Completed screenplay"
     }
   ]
-}</script>
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -501,8 +656,55 @@
       </nav>
     </div>
   </header>
-  <main id="main" aria-label="Movies">
-    <!-- Content to be added. -->
+  <main id="main" aria-label="Films">
+    <section class="films-intro shell" aria-labelledby="page-title">
+      <p class="films-kicker eyebrow">Screenplays and film projects</p>
+      <h1 id="page-title">Films</h1>
+    </section>
+
+    <section class="project-section project-section--warm" id="ascensus" aria-labelledby="ascensus-title">
+      <div class="shell project-grid">
+        <figure class="project-artwork" data-placeholder="Project image · Ascensus">
+          <img src="/images/projects/ascensus/ascensus-a4.jpg" alt="A4 portrait-format artwork for Ascensus, an original screenplay by João Miranda de Camargo." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+        </figure>
+        <div class="project-copy">
+          <p class="project-kicker eyebrow">01 / Feature screenplay · In development</p>
+          <h2 id="ascensus-title">Ascensus</h2>
+          <p class="project-description">After Eleanor's death, Audrey is left with a night she cannot remember and questions she cannot answer. When footage from that evening resurfaces, she begins retracing the hours through recordings, messages and the memories of those who were there. Each new fragment brings her closer to the truth — while making her own recollections harder to trust.</p>
+          <p class="technical-heading eyebrow">Technical information</p>
+          <dl class="technical-list">
+            <div class="technical-item"><dt>Format</dt><dd>Feature-length screenplay</dd></div>
+            <div class="technical-item"><dt>Genre</dt><dd>Psychological drama · Thriller</dd></div>
+            <div class="technical-item"><dt>Status</dt><dd>In development</dd></div>
+            <div class="technical-item"><dt>Written by</dt><dd>João Miranda de Camargo</dd></div>
+            <div class="technical-item"><dt>Setting</dt><dd>New York City</dd></div>
+          </dl>
+          <p class="project-credit">An original screenplay by João Miranda de Camargo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section project-section--white" id="beyond-the-sea" aria-labelledby="beyond-the-sea-title">
+      <div class="shell project-grid">
+        <figure class="project-artwork" data-placeholder="Project image · Beyond the Sea">
+          <img src="/images/projects/beyond-the-sea/beyond-the-sea-a4.jpg" alt="A4 portrait-format artwork for Beyond the Sea, an original screenplay by J. M. Camargo." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+        </figure>
+        <div class="project-copy">
+          <p class="project-kicker eyebrow">02 / Feature screenplay · Completed</p>
+          <h2 id="beyond-the-sea-title">Beyond the Sea</h2>
+          <p class="project-description">After 742 days alone on a remote island, Calisto has built a quiet life shaped by the sea. When a young man washes ashore with no memory of how he arrived, her solitude gives way to an unexpected connection. But as he begins to imagine a life beyond the island, Calisto is forced to confront the possibility that the world she has always known may not be the only one waiting for her.</p>
+          <p class="technical-heading eyebrow">Technical information</p>
+          <dl class="technical-list">
+            <div class="technical-item"><dt>Format</dt><dd>Feature-length screenplay</dd></div>
+            <div class="technical-item"><dt>Genre</dt><dd>Drama</dd></div>
+            <div class="technical-item"><dt>Status</dt><dd>Screenplay complete</dd></div>
+            <div class="technical-item"><dt>Written by</dt><dd>J. M. Camargo</dd></div>
+            <div class="technical-item"><dt>Setting</dt><dd>Remote island · Open sea</dd></div>
+          </dl>
+          <p class="project-credit">An original screenplay by J. M. Camargo.</p>
+        </div>
+      </div>
+    </section>
   </main>
   <footer class="footer">
     <div class="shell">
