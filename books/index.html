@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Books | João Miranda de Camargo</title>
-  <meta name="description" content="Books and short fiction by João Miranda de Camargo, including Tomorrow's War: The Beginning of the End and The Species (A Espécie), a free short story whose full text is in Portuguese.">
+  <meta name="description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, the free short story The Species, and A Sonda de Marte, a work in development.">
   <meta name="author" content="João Miranda de Camargo">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -522,7 +522,9 @@ img { display: block; max-width: 100%; }
   .book-project-facts { grid-template-columns: 1fr 1fr; }
 }
 
-  </style>
+    .upcoming-book { border-top: 1px solid #e6e3dd; }
+  .upcoming-book .book-project-copy h2 { font-size: clamp(42px, 5.4vw, 70px); }
+</style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -642,7 +644,7 @@ img { display: block; max-width: 100%; }
       "@id": "https://ogramac.com.br/books/#webpage",
       "url": "https://ogramac.com.br/books/",
       "name": "Books | João Miranda de Camargo",
-      "description": "Books and short fiction by João Miranda de Camargo, including Tomorrow's War: The Beginning of the End and The Species (A Espécie), a free short story whose full text is in Portuguese.",
+      "description": "Books and fiction by João Miranda de Camargo, including Tomorrow’s War, the free short story The Species, and A Sonda de Marte, a work in development.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://ogramac.com.br/#website"
@@ -662,6 +664,9 @@ img { display: block; max-width: 100%; }
         },
         {
           "@id": "https://ogramac.com.br/books/#a-especie"
+        },
+        {
+          "@id": "https://ogramac.com.br/books/#a-sonda-de-marte"
         }
       ],
       "dateModified": "2026-12-08"
@@ -705,6 +710,20 @@ img { display: block; max-width: 100%; }
         "contentUrl": "https://ogramac.com.br/files/a-especie.pdf",
         "encodingFormat": "application/pdf"
       }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ogramac.com.br/books/#a-sonda-de-marte",
+      "name": "A Sonda de Marte",
+      "alternateName": "The Mars Probe",
+      "description": "In 1986, astronomers detect an object from outside the Solar System. At first it looks like an asteroid. Then it starts broadcasting prime numbers over the radio. When calculations show it will pass close to Mars, scientists and astronauts try to find out whether the planet was its destination all along.",
+      "author": {
+        "@id": "https://ogramac.com.br/#person"
+      },
+      "inLanguage": "pt-BR",
+      "genre": "Science fiction",
+      "creativeWorkStatus": "In development",
+      "url": "https://ogramac.com.br/books/#a-sonda-de-marte"
     }
   ]
 }
@@ -712,7 +731,7 @@ img { display: block; max-width: 100%; }
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="João Miranda de Camargo">
   <meta property="og:title" content="Books | João Miranda de Camargo">
-  <meta property="og:description" content="Books and short fiction by João Miranda de Camargo, including Tomorrow&#x27;s War: The Beginning of the End and The Species (A Espécie), a free short story whose full text is in Portuguese.">
+  <meta property="og:description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, the free short story The Species, and A Sonda de Marte, a work in development.">
   <meta property="og:url" content="https://ogramac.com.br/books/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
@@ -723,7 +742,7 @@ img { display: block; max-width: 100%; }
   <meta property="og:image:alt" content="Cover of Uma Guerra do Amanhã: O Início do Fim">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Books | João Miranda de Camargo">
-  <meta name="twitter:description" content="Books and short fiction by João Miranda de Camargo, including Tomorrow&#x27;s War: The Beginning of the End and The Species (A Espécie), a free short story whose full text is in Portuguese.">
+  <meta name="twitter:description" content="Books and fiction by João Miranda de Camargo, including Tomorrow’s War, the free short story The Species, and A Sonda de Marte, a work in development.">
   <meta name="twitter:image" content="https://ogramac.com.br/images/projects/ugda/o-inicio-do-fim-cover.jpg">
   <meta name="twitter:image:alt" content="Cover of Uma Guerra do Amanhã: O Início do Fim">
 </head>
@@ -845,6 +864,19 @@ img { display: block; max-width: 100%; }
       </div>
     </section>
     
+    <section class="book-project-section upcoming-book" id="a-sonda-de-marte" aria-labelledby="a-sonda-de-marte-title">
+      <div class="shell">
+        <div class="book-project-copy">
+          <p class="book-project-kicker eyebrow">Coming Next</p>
+          <h2 id="a-sonda-de-marte-title">A Sonda de Marte</h2>
+          <p class="book-project-original-note">English title: <em>The Mars Probe</em></p>
+          <p class="book-project-byline">By João Miranda de Camargo · J. M. Camargo</p>
+          <p class="book-project-description">In 1986, astronomers detect an object from outside the Solar System. At first it looks like an asteroid. Then it starts broadcasting prime numbers over the radio. When calculations show it will pass close to Mars, scientists and astronauts try to find out whether the planet was its destination all along.</p>
+          <p class="short-fiction-meta">Science fiction · Part 1 · In development</p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="footer">
