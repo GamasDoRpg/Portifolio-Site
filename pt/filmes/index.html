@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Filmes | João Miranda de Camargo</title>
-  <meta name="description" content="Projetos de cinema e roteiros de João Miranda de Camargo.">
+  <title>Filmes e Roteiros | João Miranda de Camargo</title>
+  <meta name="description" content="Roteiros originais e projetos cinematográficos de João Miranda de Camargo, incluindo Ascensus, um suspense psicológico, e Além do Mar, um drama.">
   <meta name="author" content="João Miranda de Camargo">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -406,24 +406,123 @@
   .interior-feature-copy h2 { margin-top: 10px; }
 }
 
+  
+/* Films page — alternating screenplay sections */
+.films-intro {
+  padding-block: clamp(104px, 14vw, 190px) clamp(68px, 8vw, 110px);
+}
+.films-kicker { margin-bottom: 22px; color: var(--muted); }
+.films-intro h1 {
+  max-width: none;
+  font-family: var(--serif);
+  font-size: clamp(64px, 10vw, 138px);
+  font-weight: 400;
+  line-height: .94;
+  letter-spacing: -.075em;
+}
+.project-section { padding-block: clamp(76px, 10vw, 138px); }
+.project-section--warm { background: #F4F3F0; }
+.project-section--white { background: #fff; }
+.project-grid {
+  display: grid;
+  grid-template-columns: minmax(270px, .88fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(46px, 7vw, 100px);
+}
+.project-artwork {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 210 / 297;
+  justify-self: start;
+  overflow: hidden;
+  background: #e9e7e2;
+}
+.project-artwork img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.project-artwork.is-empty::after {
+  content: attr(data-placeholder);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  color: #77736d;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  line-height: 1.8;
+  text-align: center;
+  text-transform: uppercase;
+}
+.project-copy { max-width: 760px; }
+.project-kicker { margin-bottom: 22px; color: var(--accent); }
+.project-copy h2 {
+  margin-bottom: 28px;
+  font-family: var(--serif);
+  font-size: clamp(54px, 7vw, 94px);
+  font-weight: 400;
+  line-height: .98;
+  letter-spacing: -.07em;
+}
+.project-description {
+  max-width: 690px;
+  color: #505050;
+  font: 400 clamp(19px, 2.1vw, 25px)/1.65 var(--serif);
+  letter-spacing: -.015em;
+}
+.technical-heading { margin-top: clamp(38px, 5vw, 62px); margin-bottom: 15px; color: var(--muted); }
+.technical-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid rgba(90,85,77,.2);
+}
+.technical-item { min-width: 0; padding: 15px 18px 15px 0; border-bottom: 1px solid rgba(90,85,77,.2); }
+.technical-item dt {
+  margin-bottom: 5px;
+  color: #88837b;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.technical-item dd { color: #33312e; font-size: 13px; line-height: 1.65; overflow-wrap: anywhere; }
+.project-credit { margin-top: 22px; color: #88837b; font-size: 11px; line-height: 1.8; }
+@media (max-width: 850px) {
+  .project-grid { grid-template-columns: minmax(230px, .8fr) minmax(0, 1.2fr); gap: 36px; }
+  .project-artwork { max-width: 360px; }
+  .project-copy h2 { font-size: clamp(48px, 7vw, 72px); }
+}
+@media (max-width: 620px) {
+  .films-intro { padding-block: 76px 64px; }
+  .films-intro h1 { font-size: clamp(60px, 16vw, 88px); }
+  .project-section { padding-block: 58px 70px; }
+  .project-grid { grid-template-columns: 1fr; gap: 36px; }
+  .project-artwork { width: min(88%, 340px); max-width: none; }
+  .project-copy h2 { font-size: clamp(52px, 13vw, 72px); }
+  .project-description { font-size: 20px; }
+  .technical-list { grid-template-columns: 1fr 1fr; }
+}
+
   </style>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='23' fill='%2323211e'%3EJMC%3C/text%3E%3C/svg%3E">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="João Miranda de Camargo">
-  <meta property="og:title" content="Filmes | João Miranda de Camargo">
-  <meta property="og:description" content="Projetos de cinema e roteiros de João Miranda de Camargo.">
+  <meta property="og:title" content="Filmes e Roteiros | João Miranda de Camargo">
+  <meta property="og:description" content="Roteiros originais e projetos cinematográficos de João Miranda de Camargo, incluindo Ascensus, um suspense psicológico, e Além do Mar, um drama.">
   <meta property="og:url" content="https://ogramac.com.br/pt/filmes/">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:image" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
   <meta property="og:image:secure_url" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="Retrato de João Miranda de Camargo.">
+  <meta property="og:image:alt" content="Retrato de João Miranda de Camargo, escritor e roteirista brasileiro.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Filmes | João Miranda de Camargo">
-  <meta name="twitter:description" content="Projetos de cinema e roteiros de João Miranda de Camargo.">
+  <meta name="twitter:title" content="Filmes e Roteiros | João Miranda de Camargo">
+  <meta name="twitter:description" content="Roteiros originais e projetos cinematográficos de João Miranda de Camargo, incluindo Ascensus, um suspense psicológico, e Além do Mar, um drama.">
   <meta name="twitter:image" content="https://ogramac.com.br/images/photos/exemplemyphoto.png">
-  <script type="application/ld+json">{
+  <meta name="twitter:image:alt" content="Retrato de João Miranda de Camargo, escritor e roteirista brasileiro.">
+  <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -450,14 +549,18 @@
       "@type": "CollectionPage",
       "@id": "https://ogramac.com.br/pt/filmes/#webpage",
       "url": "https://ogramac.com.br/pt/filmes/",
-      "name": "Filmes | João Miranda de Camargo",
-      "description": "Projetos de cinema e roteiros de João Miranda de Camargo.",
+      "name": "Filmes e Roteiros | João Miranda de Camargo",
+      "description": "Roteiros originais e projetos cinematográficos de João Miranda de Camargo, incluindo Ascensus, um suspense psicológico, e Além do Mar, um drama.",
       "inLanguage": "pt-BR",
+      "dateModified": "2026-12-08",
       "isPartOf": {
         "@id": "https://ogramac.com.br/#website"
       },
       "about": {
         "@id": "https://ogramac.com.br/#person"
+      },
+      "mainEntity": {
+        "@id": "https://ogramac.com.br/pt/filmes/#projects"
       },
       "breadcrumb": {
         "@id": "https://ogramac.com.br/pt/filmes/#breadcrumb"
@@ -480,9 +583,61 @@
           "item": "https://ogramac.com.br/pt/filmes/"
         }
       ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://ogramac.com.br/pt/filmes/#projects",
+      "name": "Projetos de roteiro de João Miranda de Camargo",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 2,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://ogramac.com.br/#ascensus"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://ogramac.com.br/#beyond-the-sea"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ogramac.com.br/#ascensus",
+      "name": "Ascensus",
+      "url": "https://ogramac.com.br/movies/#ascensus",
+      "author": {
+        "@id": "https://ogramac.com.br/#person"
+      },
+      "description": "Após a morte de Eleanor, Audrey fica com uma noite da qual não consegue se lembrar e perguntas para as quais não encontra respostas. Quando imagens daquela noite reaparecem, ela começa a reconstruir as horas por meio de gravações, mensagens e lembranças de quem esteve lá. Cada novo fragmento a aproxima da verdade — enquanto torna suas próprias memórias mais difíceis de confiar.",
+      "genre": [
+        "Drama psicológico",
+        "Suspense"
+      ],
+      "creativeWorkStatus": "Em desenvolvimento"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ogramac.com.br/#beyond-the-sea",
+      "name": "Além do Mar",
+      "alternateName": "Beyond the Sea",
+      "url": "https://ogramac.com.br/pt/filmes/#beyond-the-sea",
+      "author": {
+        "@id": "https://ogramac.com.br/#person"
+      },
+      "description": "Após 742 dias sozinha em uma ilha remota, Calisto construiu uma vida tranquila, moldada pelo mar. Quando um jovem aparece na praia sem memória de como chegou ali, sua solidão dá lugar a uma conexão inesperada. Mas, à medida que ele começa a imaginar uma vida para além da ilha, Calisto precisa confrontar a possibilidade de que o mundo que sempre conheceu talvez não seja o único à sua espera.",
+      "genre": "Drama",
+      "creativeWorkStatus": "Roteiro concluído"
     }
   ]
-}</script>
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Pular para o conteúdo</a>
@@ -502,7 +657,54 @@
     </div>
   </header>
   <main id="main" aria-label="Filmes">
-    <!-- Conteúdo a ser adicionado. -->
+    <section class="films-intro shell" aria-labelledby="page-title">
+      <p class="films-kicker eyebrow">Roteiros e projetos cinematográficos</p>
+      <h1 id="page-title">Filmes</h1>
+    </section>
+
+    <section class="project-section project-section--warm" id="ascensus" aria-labelledby="ascensus-title">
+      <div class="shell project-grid">
+        <figure class="project-artwork" data-placeholder="Imagem do projeto · Ascensus">
+          <img src="/images/projects/ascensus/ascensus-a4.jpg" alt="Imagem em formato A4 para Ascensus, roteiro original de João Miranda de Camargo." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+        </figure>
+        <div class="project-copy">
+          <p class="project-kicker eyebrow">01 / Roteiro de longa-metragem · Em desenvolvimento</p>
+          <h2 id="ascensus-title">Ascensus</h2>
+          <p class="project-description">Após a morte de Eleanor, Audrey fica com uma noite da qual não consegue se lembrar e perguntas para as quais não encontra respostas. Quando imagens daquela noite reaparecem, ela começa a reconstruir as horas por meio de gravações, mensagens e lembranças de quem esteve lá. Cada novo fragmento a aproxima da verdade — enquanto torna suas próprias memórias mais difíceis de confiar.</p>
+          <p class="technical-heading eyebrow">Informações técnicas</p>
+          <dl class="technical-list">
+            <div class="technical-item"><dt>Formato</dt><dd>Roteiro de longa-metragem</dd></div>
+            <div class="technical-item"><dt>Gênero</dt><dd>Drama psicológico · Suspense</dd></div>
+            <div class="technical-item"><dt>Status</dt><dd>Em desenvolvimento</dd></div>
+            <div class="technical-item"><dt>Roteiro</dt><dd>João Miranda de Camargo</dd></div>
+            <div class="technical-item"><dt>Ambientação</dt><dd>Nova York</dd></div>
+          </dl>
+          <p class="project-credit">Roteiro original de João Miranda de Camargo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section project-section--white" id="beyond-the-sea" aria-labelledby="beyond-the-sea-title">
+      <div class="shell project-grid">
+        <figure class="project-artwork" data-placeholder="Imagem do projeto · Além do Mar">
+          <img src="/images/projects/beyond-the-sea/beyond-the-sea-a4.jpg" alt="Imagem em formato A4 para Além do Mar, roteiro original de J. M. Camargo." loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+        </figure>
+        <div class="project-copy">
+          <p class="project-kicker eyebrow">02 / Roteiro de longa-metragem · Concluído</p>
+          <h2 id="beyond-the-sea-title">Além do Mar</h2>
+          <p class="project-description">Após 742 dias sozinha em uma ilha remota, Calisto construiu uma vida tranquila, moldada pelo mar. Quando um jovem aparece na praia sem memória de como chegou ali, sua solidão dá lugar a uma conexão inesperada. Mas, à medida que ele começa a imaginar uma vida para além da ilha, Calisto precisa confrontar a possibilidade de que o mundo que sempre conheceu talvez não seja o único à sua espera.</p>
+          <p class="technical-heading eyebrow">Informações técnicas</p>
+          <dl class="technical-list">
+            <div class="technical-item"><dt>Formato</dt><dd>Roteiro de longa-metragem</dd></div>
+            <div class="technical-item"><dt>Gênero</dt><dd>Drama</dd></div>
+            <div class="technical-item"><dt>Status</dt><dd>Roteiro concluído</dd></div>
+            <div class="technical-item"><dt>Roteiro</dt><dd>J. M. Camargo</dd></div>
+            <div class="technical-item"><dt>Ambientação</dt><dd>Ilha remota · Mar aberto</dd></div>
+          </dl>
+          <p class="project-credit">Roteiro original de J. M. Camargo.</p>
+        </div>
+      </div>
+    </section>
   </main>
   <footer class="footer">
     <div class="shell">
