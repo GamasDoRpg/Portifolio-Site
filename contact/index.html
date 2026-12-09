@@ -236,10 +236,13 @@
   border-bottom: 1px solid #c9c9c5;
   font-size: 12px;
   line-height: 1.5;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
   transition: color .2s ease, border-color .2s ease;
 }
 .contact-email:hover { color: var(--accent); border-color: var(--accent); }
+.contact-emails { display: grid; justify-items: end; gap: 10px; min-width: 0; }
+.contact-alternative { display: grid; justify-items: inherit; gap: 2px; min-width: 0; }
+.contact-alternative span { color: var(--muted); font-size: 11px; }
 @media (max-width: 850px) {
   .contact-group { grid-template-columns: minmax(120px, .5fr) minmax(0, 1.5fr); gap: 36px; }
 }
@@ -252,6 +255,7 @@
   .contact-group-copy h2 { margin-bottom: 18px; }
   .contact-entry { grid-template-columns: 1fr; gap: 12px; padding-block: 21px; }
   .contact-email { justify-self: start; }
+  .contact-emails { justify-items: start; }
 }
 
 /* About page */
@@ -517,7 +521,13 @@
                   <h3>Tomorrow's War</h3>
                   <p>Correspondence about the trilogy and its publication.</p>
                 </div>
-                <a class="contact-email" href="mailto:ugda@ogramac.com.br">ugda@ogramac.com.br</a>
+                <div class="contact-emails">
+                  <a class="contact-email" href="mailto:ugda@ogramac.com.br">ugda@ogramac.com.br</a>
+                  <div class="contact-alternative">
+                    <span>Alternative</span>
+                    <a class="contact-email" href="mailto:umaguerradoamanha@gmail.com">umaguerradoamanha@gmail.com</a>
+                  </div>
+                </div>
               </article>
               <article class="contact-entry">
                 <div>
@@ -559,30 +569,16 @@
           </div>
         </section>
         <section class="contact-group" aria-labelledby="general-title">
-          <p class="contact-group-label eyebrow">03 / General & personal</p>
+          <p class="contact-group-label eyebrow">03 / General</p>
           <div class="contact-group-copy">
             <h2 id="general-title">Other correspondence</h2>
             <div class="contact-list">
               <article class="contact-entry">
                 <div>
                   <h3>General contact</h3>
-                  <p>General messages and enquiries that do not fit another category.</p>
+                  <p>General messages, direct and personal correspondence, and enquiries that do not fit another category.</p>
                 </div>
                 <a class="contact-email" href="mailto:contact@ogramac.com.br">contact@ogramac.com.br</a>
-              </article>
-              <article class="contact-entry">
-                <div>
-                  <h3>Direct correspondence</h3>
-                  <p>Messages addressed directly to João.</p>
-                </div>
-                <a class="contact-email" href="mailto:joao@ogramac.com.br">joao@ogramac.com.br</a>
-              </article>
-              <article class="contact-entry">
-                <div>
-                  <h3>Personal correspondence</h3>
-                  <p>Personal messages and private correspondence.</p>
-                </div>
-                <a class="contact-email" href="mailto:personal@ogramac.com.br">personal@ogramac.com.br</a>
               </article>
             </div>
           </div>
